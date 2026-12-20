@@ -1,0 +1,12 @@
+{
+  "name": "puzzle-calendar",
+  "private": true,
+  "description": "Pick a date and see how to lay the eight pieces of a daily puzzle calendar so only that month and day show, with every solution.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1"
+  }
+}
