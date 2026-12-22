@@ -1,5 +1,9 @@
 import fs from "fs";
 
+// A solution for every date, chosen so that the fewest squares change, in all,
+// from one day to the next. Run validDates.js first (with --leapYear, so that
+// February 29 is on the path), then this, then prettyBestPath.js.
+
 const solutions = JSON.parse(
   fs.readFileSync(new URL("../generated/allSolutions.json", import.meta.url))
 );
@@ -8,73 +12,49 @@ const validDates = JSON.parse(
   fs.readFileSync(new URL("../generated/validDates.json", import.meta.url))
 );
 
-const scoredPairs = {};
-
-let lowestScore = Infinity;
-
-function getScoredPairs(firstDateIndex) {
-  const firstDate = validDates[firstDateIndex];
-  const secondDate = validDates[firstDateIndex + 1];
-  const dateKey = `${firstDate}-${secondDate}`;
-  if (scoredPairs[dateKey]) {
-    return scoredPairs[dateKey];
-  }
-  scoredPairs[dateKey] = [];
-  solutions[firstDate].forEach((firstDateSolution, firstDateSolutionIndex) => {
-    solutions[secondDate].forEach(
-      (secondDateSolution, secondDateSolutionIndex) => {
-        let score = 0;
-        for (let i = 0; i < 43; i++) {
-          if (firstDateSolution[i] !== secondDateSolution[i]) {
-            score++;
-          }
-        }
-        scoredPairs[dateKey].push([
-          firstDateSolutionIndex,
-          secondDateSolutionIndex,
-          score,
-        ]);
-      }
-    );
-  });
-  scoredPairs[dateKey] = scoredPairs[dateKey].sort((a, b) => a[2] - b[2]);
-  return scoredPairs[dateKey];
-}
-
-let runs = 0;
-
-function findBestPath(path = [], score = 0, dayPairIndex = 0) {
-  runs++;
-  if (runs % 100000000 === 0) {
-    console.log(
-      `${runs / 100000000}00 million runs (current best score: ${lowestScore})`
-    );
-  }
-  const dayPairScores = getScoredPairs(path.length);
-  if (dayPairIndex >= dayPairScores.length) {
-    return;
-  }
-  const newScore = score + dayPairScores[dayPairIndex][2];
-  if (newScore > lowestScore) {
-    return;
-  }
-  const newPath = [...path, dayPairScores[dayPairIndex][0]];
-  if (newPath.length === validDates.length - 1) {
-    if (newScore < lowestScore) {
-      lowestScore = newScore;
-      fs.writeFileSync("./generated/bestPath.json", JSON.stringify(newPath), {
-        encoding: "utf8",
-      });
-      console.log(newPath.join(","));
+/** How many of the 43 squares differ between two solutions. */
+function changes(a, b) {
+  let score = 0;
+  for (let i = 0; i < 43; i++) {
+    if (a[i] !== b[i]) {
+      score++;
     }
-    return;
   }
-  const nextDayPairScores = getScoredPairs(path.length + 1);
-  const lastB = dayPairScores[dayPairIndex][1];
-  const filtered = nextDayPairScores.filter((entry) => entry[0] !== lastB);
-  for (let nextB = 0; nextB < filtered.length; nextB++) {
-    findBestPath(newPath, newScore, nextB);
-  }
+  return score;
 }
 
-findBestPath();
+// Day by day: the lowest total that ends at each of the day's solutions, and
+// which of the day before's solutions it came from.
+let totals = solutions[validDates[0]].map(() => 0);
+const cameFrom = [null];
+for (let day = 1; day < validDates.length; day++) {
+  const before = solutions[validDates[day - 1]];
+  const from = [];
+  const next = solutions[validDates[day]].map((solution, index) => {
+    let lowest = Infinity;
+    before.forEach((earlier, earlierIndex) => {
+      const total = totals[earlierIndex] + changes(earlier, solution);
+      if (total < lowest) {
+        lowest = total;
+        from[index] = earlierIndex;
+      }
+    });
+    return lowest;
+  });
+  totals = next;
+  cameFrom.push(from);
+}
+
+// Walk back from the best ending.
+const lowestScore = Math.min(...totals);
+const path = [totals.indexOf(lowestScore)];
+for (let day = validDates.length - 1; day > 0; day--) {
+  path.unshift(cameFrom[day][path[0]]);
+}
+
+fs.writeFileSync("./generated/bestPath.json", JSON.stringify(path), {
+  encoding: "utf8",
+});
+console.log(
+  `Saved path to bestPath.json: ${lowestScore} squares change over ${validDates.length} days`
+);

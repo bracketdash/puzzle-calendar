@@ -19,7 +19,12 @@ if (args.length >= 2) {
 }
 
 const dateKey = TARGET_MONTH + TARGET_DAY;
-const solution = prettyBestPath.find((entry) => entry[0] === dateKey)[1];
+const found = prettyBestPath.find((entry) => entry[0] === dateKey);
+if (!found) {
+  console.error(`Error: ${TARGET_MONTH} ${TARGET_DAY} isn't a date. Try: node lookup mar 2`);
+  process.exit(1);
+}
+const solution = found[1];
 
 const pieceColors = {
   A: chalk.bgRed,

@@ -108,4 +108,18 @@ for (const date of dates) {
   }
 }
 
+// The best path: a stored solution for every date, with the fewest squares changing from day to day.
+const bestPath = require(path.join(root, "generated", "prettyBestPath.json"));
+const layouts = bestPath.map(([, rows]) => rows.join(""));
+const changes = (a, b) => [...a].filter((ch, i) => ch !== b[i]).length;
+check("the best path has every date, in order", bestPath.map(([date]) => date).join() === dates.join());
+check("each of its days is a stored solution", bestPath.every(([date], i) => solutions[date].includes(layouts[i])));
+const around = (layout, i) => (i ? changes(layouts[i - 1], layout) : 0) + (i < layouts.length - 1 ? changes(layout, layouts[i + 1]) : 0);
+check("no other solution for a day would change fewer squares", bestPath.every(([date], i) => {
+  const now = around(layouts[i], i);
+  return solutions[date].every((s) => around(s, i) >= now);
+}));
+const average = layouts.slice(1).reduce((sum, s, i) => sum + changes(layouts[i], s), 0) / (layouts.length - 1);
+check("about 14 squares change a day", average < 14.5, average);
+
 done(`${total} solutions checked`);

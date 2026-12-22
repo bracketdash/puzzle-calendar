@@ -4,167 +4,167 @@
     [
       "OFFFFD",
       "HHFDDD",
-      "OHBBBDC",
-      "HHBAAAC",
-      "GGBAAAC",
-      "GGEEECC",
-      "GEE"
+      "OHBBBDG",
+      "HHEEBGG",
+      "EEECBGG",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN2",
     [
-      "OGGAAA",
-      "BGGAAA",
-      "BOGDECC",
-      "BBBDEEC",
-      "HHDDDEC",
-      "HFFFFEC",
-      "HHF"
+      "OFFFFD",
+      "HHFDDD",
+      "HOBBBDG",
+      "HHEEBGG",
+      "EEECBGG",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN3",
     [
-      "OEAAAD",
-      "EEAAAD",
-      "ECOGDDD",
-      "ECGGHHH",
-      "BCGGHFH",
-      "BCCFFFF",
-      "BBB"
+      "OEFFFF",
+      "EEHHFG",
+      "EDOHBGG",
+      "EDHHBGG",
+      "DDDCBBB",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN4",
     [
-      "OFFFFE",
-      "AAFHHE",
-      "AADOHEE",
-      "AADHHGE",
-      "BDDDCGG",
-      "BCCCCGG",
-      "BBB"
+      "OEFFFF",
+      "EEHHFG",
+      "EDHOBGG",
+      "EDHHBGG",
+      "DDDCBBB",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN5",
     [
-      "OEDAAA",
-      "EEDAAA",
-      "EDDDOGC",
-      "EHHHGGC",
-      "BHFHGGC",
-      "BFFFFCC",
-      "BBB"
+      "OEFFFF",
+      "EEGFHH",
+      "EDGGOHB",
+      "EDGGHHB",
+      "DDDCBBB",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN6",
     [
-      "OECCCC",
-      "EEHHHC",
-      "EDHFHOG",
-      "EDFFBGG",
-      "DDDFBGG",
-      "AAAFBBB",
+      "OEFFFF",
+      "EEGFHH",
+      "EDGGHOB",
+      "EDGGHHB",
+      "DDDCBBB",
+      "AAACCCC",
       "AAA"
     ]
   ],
   [
     "JAN7",
     [
-      "OGGHHH",
-      "EGGHFH",
-      "EGFFFFO",
-      "EEDCCCC",
-      "BEDCAAA",
-      "BDDDAAA",
-      "BBB"
+      "OEFFFF",
+      "EEBHFH",
+      "EDBHHHO",
+      "EDBBBGG",
+      "DDDCGGG",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN8",
     [
-      "OCCCCD",
-      "FFFFCD",
-      "HHFEDDD",
-      "OHEEBBB",
-      "HHEAAAB",
-      "GGEAAAB",
-      "GGG"
+      "OFFFFE",
+      "BBBFEE",
+      "HHBDEGG",
+      "OHBDEGG",
+      "HHDDDGC",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN9",
     [
-      "OAAAFE",
-      "DAAAFE",
-      "DDDFFEE",
-      "DOGHFHE",
-      "BGGHHHC",
-      "BGGCCCC",
-      "BBB"
+      "OFFFFE",
+      "BBBFEE",
+      "HHBDEGG",
+      "HOBDEGG",
+      "HHDDDGC",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "JAN10",
     [
-      "OEAAAD",
-      "EEAAAD",
-      "ECHHDDD",
-      "ECOHGGG",
-      "BCHHFGG",
-      "BCCFFFF",
-      "BBB"
+      "OFFFFE",
+      "BBBFEE",
+      "BDCCEGG",
+      "BDOCEGG",
+      "DDDCHGH",
+      "AAACHHH",
+      "AAA"
     ]
   ],
   [
     "JAN11",
     [
-      "OEAAAD",
-      "EEAAAD",
-      "EGGGDDD",
-      "EGGOFHH",
-      "BCFFFFH",
-      "BCCCCHH",
-      "BBB"
+      "OECCCC",
+      "EEBBBC",
+      "EDBHHGG",
+      "EDBOHGG",
+      "DDDHHFG",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JAN12",
     [
-      "OEDAAA",
-      "EEDAAA",
-      "EDDDHHC",
-      "EGGGOHC",
-      "BGGFHHC",
-      "BFFFFCC",
-      "BBB"
+      "OECCCC",
+      "EEBBBC",
+      "EDBHHGG",
+      "EDBHOGG",
+      "DDDHHFG",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JAN13",
     [
-      "OEBAAA",
-      "EEBAAA",
-      "ECBBBHH",
-      "ECCCCOH",
-      "GDDDFHH",
-      "GGDFFFF",
-      "GGD"
+      "OECCCC",
+      "EEBBBC",
+      "EDBGGHH",
+      "EDBGGOH",
+      "DDDGFHH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JAN14",
     [
-      "OFFFFD",
-      "HHFEED",
-      "HEEEDDD",
-      "HHCBBBO",
-      "GGCBAAA",
-      "GGCBAAA",
-      "GCC"
+      "OECCCC",
+      "EEBBBC",
+      "EDBGGHH",
+      "EDBGGHO",
+      "DDDGFHH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
@@ -182,72 +182,72 @@
   [
     "JAN16",
     [
-      "OAAACE",
-      "DAAACE",
-      "DDDFCEE",
-      "DHHFCCE",
-      "BOHFFGG",
-      "BHHFGGG",
-      "BBB"
+      "OEAAAD",
+      "EEAAAD",
+      "EBBBDDD",
+      "ECCBHHH",
+      "GOCBHFH",
+      "GGCFFFF",
+      "GGC"
     ]
   ],
   [
     "JAN17",
     [
-      "OBAAAD",
-      "CBAAAD",
-      "CBBBDDD",
-      "CFFFFHH",
-      "CCOFEEH",
-      "GGEEEHH",
-      "GGG"
+      "OEAAAD",
+      "EEAAAD",
+      "ECGGDDD",
+      "ECGGHHH",
+      "BCOGHFH",
+      "BCCFFFF",
+      "BBB"
     ]
   ],
   [
     "JAN18",
     [
-      "OECCCC",
-      "EEBBBC",
-      "EDBFFFF",
-      "EDBHHFG",
-      "DDDOHGG",
-      "AAAHHGG",
-      "AAA"
+      "OEGGGD",
+      "EEFGGD",
+      "ECFFDDD",
+      "ECFHHAA",
+      "BCFOHAA",
+      "BCCHHAA",
+      "BBB"
     ]
   ],
   [
     "JAN19",
     [
-      "OEDAAA",
-      "EEDAAA",
-      "EDDDGGC",
-      "EHHHGGC",
-      "BHFHOGC",
-      "BFFFFCC",
+      "OEGGGD",
+      "EEFGGD",
+      "ECFFDDD",
+      "ECFHHAA",
+      "BCFHOAA",
+      "BCCHHAA",
       "BBB"
     ]
   ],
   [
     "JAN20",
     [
-      "OCCCCD",
-      "AAAECD",
-      "AAAEDDD",
-      "GGGEEHH",
-      "BGGFEOH",
-      "BFFFFHH",
+      "OEGGGD",
+      "EEFGGD",
+      "ECFFDDD",
+      "ECFAAHH",
+      "BCFAAOH",
+      "BCCAAHH",
       "BBB"
     ]
   ],
   [
     "JAN21",
     [
-      "OECCCC",
-      "EEAADC",
-      "EFAADDD",
-      "EFAADHH",
-      "BFFGGHO",
-      "BFGGGHH",
+      "OEGGGD",
+      "EEFGGD",
+      "ECFFDDD",
+      "ECFAAHH",
+      "BCFAAHO",
+      "BCCAAHH",
       "BBB"
     ]
   ],
@@ -257,34 +257,34 @@
       "OEAAAD",
       "EEAAAD",
       "EGGGDDD",
-      "EGGFFFF",
+      "EGGCCCC",
       "HHBBBFC",
-      "OHBCCCC",
+      "OHBFFFF",
       "HHB"
     ]
   ],
   [
     "JAN23",
     [
-      "OAAAFE",
-      "DAAAFE",
-      "DDDFFEE",
-      "DGGHFHE",
-      "BGGHHHC",
-      "BOGCCCC",
-      "BBB"
+      "OEAAAD",
+      "EEAAAD",
+      "EGGGDDD",
+      "EGGCCCC",
+      "HHBBBFC",
+      "HOBFFFF",
+      "HHB"
     ]
   ],
   [
     "JAN24",
     [
-      "OFFFFE",
-      "BHFHDE",
-      "BHHHDEE",
-      "BBBDDDE",
-      "CCCCAAA",
-      "GGOCAAA",
-      "GGG"
+      "OEAAAD",
+      "EEAAAD",
+      "ECCGDDD",
+      "ECGGHHH",
+      "BCGGHFH",
+      "BCOFFFF",
+      "BBB"
     ]
   ],
   [
@@ -302,73 +302,73 @@
   [
     "JAN26",
     [
-      "OEFGGG",
-      "EEFFGG",
-      "EDFCCCC",
-      "EDFCBBB",
-      "DDDHHHB",
-      "AAAHOHB",
-      "AAA"
+      "OEAAAD",
+      "EEAAAD",
+      "ECGGDDD",
+      "ECGGGHH",
+      "BCFFFFH",
+      "BCCFOHH",
+      "BBB"
     ]
   ],
   [
     "JAN27",
     [
-      "OCCCCD",
-      "EAAACD",
-      "EAAADDD",
-      "EEHHHGG",
-      "BEHFHGG",
-      "BFFFFOG",
+      "OFFFFD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHAAAGG",
+      "BCAAAGG",
+      "BCCCCOG",
       "BBB"
     ]
   ],
   [
     "JAN28",
     [
-      "OEEEDF",
-      "EEDDDF",
-      "AAABDFF",
-      "AAABHFH",
-      "GBBBHHH",
-      "GGCCCCO",
-      "GGC"
+      "OFFFFD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHAAAGG",
+      "BCAAAGG",
+      "BCCCCGO",
+      "BBB"
     ]
   ],
   [
     "JAN29",
     [
-      "OEAAAD",
-      "EEAAAD",
-      "EBBBDDD",
-      "ECCBHHH",
-      "GGCBHFH",
-      "GGCFFFF",
+      "OFFFFD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "GGCAAAB",
+      "GGCAAAB",
       "OGC"
     ]
   ],
   [
     "JAN30",
     [
-      "OEBAAA",
-      "EEBAAA",
-      "EDBBBCC",
-      "EDFFFFC",
-      "DDDFGGC",
-      "HHHGGGC",
-      "HOH"
+      "OFFFFD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "GGCAAAB",
+      "GGCAAAB",
+      "GOC"
     ]
   ],
   [
     "JAN31",
     [
-      "OEBAAA",
-      "EEBAAA",
-      "EDBBBCC",
-      "EDFFFFC",
-      "DDDHFHC",
-      "GGGHHHC",
-      "GGO"
+      "OFFFFD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCCCB",
+      "AAGGGCB",
+      "AAGGBBB",
+      "AAO"
     ]
   ],
   [
@@ -386,61 +386,61 @@
   [
     "FEB2",
     [
-      "FOEHHH",
-      "FFEHDH",
-      "FOEEDDD",
-      "FAAEDGG",
-      "BAACGGG",
-      "BAACCCC",
-      "BBB"
+      "HOHCCF",
+      "HHHECF",
+      "GOEECFF",
+      "GGEDCFB",
+      "GGEDDDB",
+      "AAADBBB",
+      "AAA"
     ]
   ],
   [
     "FEB3",
     [
-      "FOBBBE",
-      "FFHHBE",
-      "FDOHBEE",
-      "FDHHGGE",
-      "DDDGGGC",
-      "AAACCCC",
+      "EOCCCC",
+      "EFFFFC",
+      "EEOFGGG",
+      "HEHDGGB",
+      "HHHDDDB",
+      "AAADBBB",
       "AAA"
     ]
   ],
   [
     "FEB4",
     [
-      "HOHGGE",
-      "HHHGGE",
-      "FCCOGEE",
-      "FFCBBBE",
-      "FDCBAAA",
-      "FDCBAAA",
-      "DDD"
+      "EOCCCC",
+      "EFFFFC",
+      "EEFOGGG",
+      "HEHDGGB",
+      "HHHDDDB",
+      "AAADBBB",
+      "AAA"
     ]
   ],
   [
     "FEB5",
     [
-      "DOFFFF",
-      "DDDFHH",
-      "DBBBOHC",
-      "AAABHHC",
-      "AAABEEC",
-      "GGEEECC",
-      "GGG"
+      "DOCCCC",
+      "DDDEEC",
+      "DEEEOGG",
+      "FFFFGGG",
+      "BHFHAAA",
+      "BHHHAAA",
+      "BBB"
     ]
   ],
   [
     "FEB6",
     [
-      "EOCCCC",
-      "EEGGGC",
-      "BEGGDOF",
-      "BEDDDFF",
-      "BBBHDHF",
-      "AAAHHHF",
-      "AAA"
+      "DOCCCC",
+      "DDDEEC",
+      "DEEEHOH",
+      "FFFFHHH",
+      "BFGGAAA",
+      "BGGGAAA",
+      "BBB"
     ]
   ],
   [
@@ -458,61 +458,61 @@
   [
     "FEB8",
     [
-      "HOHDDD",
-      "HHHCDF",
-      "CCCCDFF",
-      "OGAAAFB",
-      "GGAAAFB",
-      "GGEEBBB",
-      "EEE"
+      "DOCCCC",
+      "DDDEEC",
+      "DEEEGGG",
+      "OFFFFGG",
+      "BHFHAAA",
+      "BHHHAAA",
+      "BBB"
     ]
   ],
   [
     "FEB9",
     [
-      "FOAAAD",
-      "FFAAAD",
-      "FHHCDDD",
-      "FOHCCCC",
-      "BHHEEGG",
-      "BEEEGGG",
+      "FODHHH",
+      "FFDHEH",
+      "FDDDEEC",
+      "FOGAAEC",
+      "BGGAAEC",
+      "BGGAACC",
       "BBB"
     ]
   ],
   [
     "FEB10",
     [
-      "HOHBCE",
-      "HHHBCE",
-      "FBBBCEE",
-      "FFOGCCE",
-      "FDGGAAA",
-      "FDGGAAA",
-      "DDD"
+      "FODHHH",
+      "FFDHEH",
+      "FDDDEEC",
+      "FGOAAEC",
+      "BGGAAEC",
+      "BGGAACC",
+      "BBB"
     ]
   ],
   [
     "FEB11",
     [
-      "GOAAAD",
-      "GGAAAD",
-      "GGEEDDD",
-      "EEEOFHH",
-      "BCFFFFH",
-      "BCCCCHH",
+      "FODHHH",
+      "FFDHEH",
+      "FDDDEEC",
+      "FAAOGEC",
+      "BAAGGEC",
+      "BAAGGCC",
       "BBB"
     ]
   ],
   [
     "FEB12",
     [
-      "EOFAAA",
-      "EEFAAA",
-      "BEFFHHC",
-      "BEFDOHC",
-      "BBBDHHC",
-      "GGDDDCC",
-      "GGG"
+      "FODHHH",
+      "FFDHEH",
+      "FDDDEEC",
+      "FAAGOEC",
+      "BAAGGEC",
+      "BAAGGCC",
+      "BBB"
     ]
   ],
   [
@@ -522,57 +522,57 @@
       "FFDAAA",
       "FDDDCHH",
       "FCCCCOH",
-      "BBBEEHH",
+      "BGGEEHH",
       "BGGGEEE",
-      "BGG"
+      "BBB"
     ]
   ],
   [
     "FEB14",
     [
-      "DOCCCC",
-      "DDDEEC",
-      "DGGGEEE",
-      "FGGBBBO",
-      "FHHBAAA",
-      "FFHBAAA",
-      "FHH"
+      "FODAAA",
+      "FFDAAA",
+      "FDDDCHH",
+      "FCCCCHO",
+      "BGGEEHH",
+      "BGGGEEE",
+      "BBB"
     ]
   ],
   [
     "FEB15",
     [
-      "HOHBBB",
-      "HHHCCB",
-      "AAACEBF",
-      "AAACEFF",
-      "OGDCEEF",
-      "GGDDDEF",
-      "GGD"
+      "FODAAA",
+      "FFDAAA",
+      "FDDDECC",
+      "FBBBEEC",
+      "OBGGGEC",
+      "HBHGGEC",
+      "HHH"
     ]
   ],
   [
     "FEB16",
     [
-      "FOAAAD",
-      "FFAAAD",
-      "FEEEDDD",
-      "FHHEEGG",
-      "BOHCGGG",
-      "BHHCCCC",
+      "FODAAA",
+      "FFDAAA",
+      "FDDDECC",
+      "FHHGEEC",
+      "BOHGGEC",
+      "BHHGGEC",
       "BBB"
     ]
   ],
   [
     "FEB17",
     [
-      "COFFFF",
-      "CCCCFE",
-      "AABBBEE",
-      "AAHHBDE",
-      "AAOHBDE",
-      "GGHHDDD",
-      "GGG"
+      "FODAAA",
+      "FFDAAA",
+      "FDDDECC",
+      "FHHGEEC",
+      "BHOGGEC",
+      "BHHGGEC",
+      "BBB"
     ]
   ],
   [
@@ -590,96 +590,96 @@
   [
     "FEB19",
     [
-      "HOHBBB",
-      "HHHBDE",
-      "AAABDEE",
-      "AAADDDE",
-      "CCCCOFE",
-      "CGGFFFF",
+      "FOEAAA",
+      "FFEAAA",
+      "FEEBBBC",
+      "FEDHHBC",
+      "DDDHOBC",
+      "GGDHHCC",
       "GGG"
     ]
   ],
   [
     "FEB20",
     [
-      "FOAAAD",
-      "FFAAAD",
-      "FEEEDDD",
-      "FGGEEHH",
-      "BGGGCOH",
-      "BCCCCHH",
-      "BBB"
+      "FOEAAA",
+      "FFEAAA",
+      "FEECBBB",
+      "FEDCBHH",
+      "DDDCBOH",
+      "GGDCCHH",
+      "GGG"
     ]
   ],
   [
     "FEB21",
     [
-      "COBBBE",
-      "CAAABE",
-      "CAAABEE",
-      "CCFGGDE",
-      "HHFGGDO",
-      "HFFGDDD",
-      "HHF"
+      "FOEAAA",
+      "FFEAAA",
+      "FEECBBB",
+      "FEDCBHH",
+      "DDDCBHO",
+      "GGDCCHH",
+      "GGG"
     ]
   ],
   [
     "FEB22",
     [
-      "GOAAAD",
-      "GGAAAD",
-      "GGEEDDD",
-      "EEEFFFF",
-      "HHBBBFC",
-      "OHBCCCC",
-      "HHB"
+      "FOEAAA",
+      "FFEAAA",
+      "FEEBBBC",
+      "FEGGGBC",
+      "HHDGGBC",
+      "OHDDDCC",
+      "HHD"
     ]
   ],
   [
     "FEB23",
     [
-      "DOGGGB",
-      "DDDGGB",
-      "DEEBBBF",
-      "CCEEEFF",
-      "CHHAAAF",
-      "COHAAAF",
-      "CHH"
+      "FOEAAA",
+      "FFEAAA",
+      "FEEBBBC",
+      "FEGGGBC",
+      "HHDGGBC",
+      "HODDDCC",
+      "HHD"
     ]
   ],
   [
     "FEB24",
     [
-      "HOHBCE",
-      "HHHBCE",
-      "FBBBCEE",
-      "FFGGCCE",
-      "FDGGAAA",
-      "FDOGAAA",
-      "DDD"
+      "FOHHHD",
+      "FFHEHD",
+      "FCCEDDD",
+      "FCEEGAA",
+      "BCEGGAA",
+      "BCOGGAA",
+      "BBB"
     ]
   ],
   [
     "FEB25",
     [
-      "FODHHH",
-      "FFDHEH",
-      "FDDDEEC",
-      "FAAGGEC",
-      "BAAGGEC",
-      "BAAOGCC",
+      "FOHHHD",
+      "FFHEHD",
+      "FCEEDDD",
+      "FCEGGAA",
+      "BCEGGAA",
+      "BCCOGAA",
       "BBB"
     ]
   ],
   [
     "FEB26",
     [
-      "FODHHH",
-      "FFDHEH",
-      "FDDDEEC",
-      "FAAGGEC",
-      "BAAGGEC",
-      "BAAGOCC",
+      "FOHHHD",
+      "FFHEHD",
+      "FCEEDDD",
+      "FCEGGAA",
+      "BCEGGAA",
+      "BCCGOAA",
       "BBB"
     ]
   ],
@@ -698,109 +698,121 @@
   [
     "FEB28",
     [
-      "GOEAAA",
-      "GGEAAA",
-      "GGEEHHH",
-      "BBBEHFH",
-      "BDCFFFF",
-      "BDCCCCO",
-      "DDD"
+      "FOHHHD",
+      "FFHEHD",
+      "FCEEDDD",
+      "FCEAAGG",
+      "BCEAAGG",
+      "BCCAAGO",
+      "BBB"
+    ]
+  ],
+  [
+    "FEB29",
+    [
+      "HOHDDD",
+      "HHHEDF",
+      "AAAEDFF",
+      "AAAEEFB",
+      "CCCCEFB",
+      "CGGGBBB",
+      "OGG"
     ]
   ],
   [
     "MAR1",
     [
-      "GGOAAA",
-      "GGEAAA",
-      "OGEEHHF",
-      "BBBEHFF",
-      "BDCEHHF",
-      "BDCCCCF",
-      "DDD"
+      "GGODDD",
+      "GGAADF",
+      "OGAADFF",
+      "HHAACFB",
+      "HCCCCFB",
+      "HHEEBBB",
+      "EEE"
     ]
   ],
   [
     "MAR2",
     [
-      "CCOBBB",
-      "CHHBGG",
-      "COHBGGF",
-      "CHHEDGF",
-      "AAEEDFF",
-      "AAEDDDF",
-      "AAE"
+      "GGODDD",
+      "GGAADF",
+      "GOAADFF",
+      "HHAACFB",
+      "HCCCCFB",
+      "HHEEBBB",
+      "EEE"
     ]
   ],
   [
     "MAR3",
     [
-      "GGOBBB",
-      "GGHHEB",
-      "FGOHEBC",
-      "FFHHEEC",
-      "FDAAAEC",
-      "FDAAACC",
-      "DDD"
+      "GGODDD",
+      "GGHHDF",
+      "EGOHDFC",
+      "EEHHFFC",
+      "BEAAAFC",
+      "BEAAACC",
+      "BBB"
     ]
   ],
   [
     "MAR4",
     [
-      "EEOGGG",
-      "DEEEGG",
-      "DDDOAAC",
-      "DHHHAAC",
-      "BHFHAAC",
-      "BFFFFCC",
+      "GGODDD",
+      "GGHHDF",
+      "EGHODFC",
+      "EEHHFFC",
+      "BEAAAFC",
+      "BEAAACC",
       "BBB"
     ]
   ],
   [
     "MAR5",
     [
-      "AAOBBB",
-      "AADBHH",
-      "AADBOHC",
-      "GDDDHHC",
-      "GGFFFFC",
-      "GGEEFCC",
-      "EEE"
+      "GGOAAA",
+      "GGGAAA",
+      "ECCDOHH",
+      "EECDDDH",
+      "BECDFHH",
+      "BECFFFF",
+      "BBB"
     ]
   ],
   [
     "MAR6",
     [
-      "CCOAAA",
-      "CEEAAA",
-      "CFEEEOD",
-      "CFHHDDD",
-      "BFFHGGD",
-      "BFHHGGG",
+      "GGOAAA",
+      "GGGAAA",
+      "ECCHHOD",
+      "EECHDDD",
+      "BECHHFD",
+      "BECFFFF",
       "BBB"
     ]
   ],
   [
     "MAR7",
     [
-      "HHOBBB",
-      "HFFFFB",
-      "HHFEEBO",
-      "CEEEDGG",
-      "CCCCDGG",
-      "AAADDDG",
-      "AAA"
+      "CCODDD",
+      "CAAADE",
+      "CAAADEO",
+      "CHHGGEE",
+      "BHGGGFE",
+      "BHHFFFF",
+      "BBB"
     ]
   ],
   [
     "MAR8",
     [
-      "GGOCCF",
-      "GGGECF",
-      "HHEECFF",
-      "OHEDCFB",
-      "HHEDDDB",
-      "AAADBBB",
-      "AAA"
+      "GGODDD",
+      "GGGCDE",
+      "CCCCDEE",
+      "OAAHHHE",
+      "BAAHFHE",
+      "BAAFFFF",
+      "BBB"
     ]
   ],
   [
@@ -818,13 +830,13 @@
   [
     "MAR10",
     [
-      "AAODDD",
-      "AAGGDF",
-      "AAGGDFF",
-      "HHOGCFB",
-      "HCCCCFB",
-      "HHEEBBB",
-      "EEE"
+      "CCODDD",
+      "CAAADE",
+      "CAAADEE",
+      "CGOHHHE",
+      "BGGHFHE",
+      "BGGFFFF",
+      "BBB"
     ]
   ],
   [
@@ -842,61 +854,61 @@
   [
     "MAR12",
     [
-      "GGOAAA",
-      "GGEAAA",
-      "FGEEHHC",
-      "FFBEOHC",
-      "FDBEHHC",
-      "FDBBBCC",
-      "DDD"
+      "AAOGGD",
+      "AAGGGD",
+      "AAEEDDD",
+      "EEEFOHH",
+      "BCFFFFH",
+      "BCCCCHH",
+      "BBB"
     ]
   ],
   [
     "MAR13",
     [
-      "GGOAAA",
-      "GGDAAA",
-      "GFDDDHH",
-      "CFDEBOH",
-      "CFFEBHH",
-      "CFEEBBB",
-      "CCE"
+      "AAOCCE",
+      "AABCEE",
+      "AABCEHH",
+      "BBBCEOH",
+      "GDDDFHH",
+      "GGDFFFF",
+      "GGD"
     ]
   ],
   [
     "MAR14",
     [
-      "AAOGGG",
-      "AABEGG",
-      "AABEDDD",
-      "BBBEEDO",
-      "FFFFEDC",
-      "HFHCCCC",
-      "HHH"
+      "AAOCCE",
+      "AABCEE",
+      "AABCEHH",
+      "BBBCEHO",
+      "GDDDFHH",
+      "GGDFFFF",
+      "GGD"
     ]
   ],
   [
     "MAR15",
     [
-      "GGOAAA",
-      "GGFAAA",
-      "GFFFFEC",
-      "HHDDDEC",
-      "OHBDEEC",
-      "HHBDECC",
-      "BBB"
+      "AAOHHH",
+      "AABHFH",
+      "AABFFFF",
+      "BBBCCCC",
+      "OGDEEEC",
+      "GGDDDEE",
+      "GGD"
     ]
   ],
   [
     "MAR16",
     [
-      "CCODDD",
-      "CAAADE",
-      "CAAADEE",
-      "CHHGGGE",
-      "BOHGGFE",
-      "BHHFFFF",
-      "BBB"
+      "AAOHHH",
+      "AABHFH",
+      "AABFFFF",
+      "BBBCCCC",
+      "GODEEEC",
+      "GGDDDEE",
+      "GGD"
     ]
   ],
   [
@@ -914,133 +926,133 @@
   [
     "MAR18",
     [
-      "HHODCE",
-      "HDDDCE",
-      "HHFDCEE",
-      "FFFFCCE",
-      "BGGOAAA",
-      "BGGGAAA",
-      "BBB"
+      "GGOBCE",
+      "GGGBCE",
+      "FBBBCEE",
+      "FFHHCCE",
+      "FDHOAAA",
+      "FDHHAAA",
+      "DDD"
     ]
   ],
   [
     "MAR19",
     [
-      "CCOAAA",
-      "CHHAAA",
-      "CHEEBBB",
-      "CHHEEEB",
-      "GDDDOFB",
-      "GGDFFFF",
-      "GGD"
+      "AAOGCC",
+      "AAGGCE",
+      "AAGGCEE",
+      "FBBBCDE",
+      "FHHBODE",
+      "FFHBDDD",
+      "FHH"
     ]
   ],
   [
     "MAR20",
     [
-      "GGOAAA",
-      "GGEAAA",
-      "GFEEBBB",
-      "CFFEBHH",
-      "CFDEBOH",
-      "CFDDDHH",
-      "CCD"
+      "AAOGGD",
+      "AABGGD",
+      "AABGDDD",
+      "FCBBBHH",
+      "FCCCCOH",
+      "FFEEEHH",
+      "FEE"
     ]
   ],
   [
     "MAR21",
     [
-      "CCOBBB",
-      "CFFFFB",
-      "CDEFHBH",
-      "CDEEHHH",
-      "DDDEGGO",
-      "AAAEGGG",
-      "AAA"
+      "AAOGGD",
+      "AABGGD",
+      "AABGDDD",
+      "FCBBBHH",
+      "FCCCCHO",
+      "FFEEEHH",
+      "FEE"
     ]
   ],
   [
     "MAR22",
     [
-      "CGOAAA",
-      "CGGAAA",
-      "CGGEEED",
-      "CCEEDDD",
-      "HHBBBFD",
-      "OHBFFFF",
-      "HHB"
+      "AAOGGG",
+      "AABDGG",
+      "AABDDDF",
+      "BBBDEEF",
+      "HHEEEFF",
+      "OHCCCCF",
+      "HHC"
     ]
   ],
   [
     "MAR23",
     [
-      "CCODDD",
-      "CAAADE",
-      "CAAADEE",
-      "CGGHHHE",
-      "BGGHFHE",
-      "BOGFFFF",
-      "BBB"
+      "AAOGGG",
+      "AABDGG",
+      "AABDDDF",
+      "BBBDEEF",
+      "HHEEEFF",
+      "HOCCCCF",
+      "HHC"
     ]
   ],
   [
     "MAR24",
     [
-      "CCOBBB",
-      "CFFFFB",
-      "CDEFHBH",
-      "CDEEHHH",
-      "DDDEAAA",
-      "GGOEAAA",
-      "GGG"
+      "AAOGGG",
+      "AADGGE",
+      "AADDDEF",
+      "CCDBEEF",
+      "CHHBEFF",
+      "CHOBBBF",
+      "CHH"
     ]
   ],
   [
     "MAR25",
     [
-      "EEOGGG",
-      "DEEEGG",
-      "DDDAAAC",
-      "DHHAAAC",
-      "BHFFFFC",
-      "BHHOFCC",
-      "BBB"
+      "AAOGGD",
+      "AABGGD",
+      "AABGDDD",
+      "CEBBBHH",
+      "CEFFFFH",
+      "CEEOFHH",
+      "CCE"
     ]
   ],
   [
     "MAR26",
     [
-      "GGOAAA",
-      "GGGAAA",
-      "BBBFFFF",
-      "BECDFHH",
-      "BECDDDH",
-      "EECDOHH",
-      "ECC"
+      "AAOGGD",
+      "AABGGD",
+      "AABGDDD",
+      "CEBBBHH",
+      "CEFFFFH",
+      "CEEFOHH",
+      "CCE"
     ]
   ],
   [
     "MAR27",
     [
-      "GGOAAA",
-      "GGCAAA",
-      "GECHHHF",
-      "EECHBHF",
-      "EDCCBFF",
-      "EDBBBOF",
-      "DDD"
+      "AAOGGG",
+      "AABGGD",
+      "AABDDDF",
+      "HHBBBDF",
+      "HCCCCFF",
+      "HHEECOF",
+      "EEE"
     ]
   ],
   [
     "MAR28",
     [
-      "CCOBBB",
-      "CFFFFB",
-      "CDEFHBH",
-      "CDEEHHH",
-      "DDDEGGG",
-      "AAAEGGO",
-      "AAA"
+      "AAOFHH",
+      "AABFFH",
+      "AABFHHD",
+      "BBBFDDD",
+      "GGCCCCD",
+      "GGEEECO",
+      "GEE"
     ]
   ],
   [
@@ -1049,177 +1061,177 @@
       "AAOHHH",
       "AABHFH",
       "AABFFFF",
-      "BBBEEED",
-      "GGEEDDD",
-      "GGCCCCD",
-      "OGC"
+      "BBBCCCC",
+      "GGDEEEC",
+      "GGDDDEE",
+      "OGD"
     ]
   ],
   [
     "MAR30",
     [
-      "CHOHAA",
-      "CHHHAA",
-      "CGGGAAD",
-      "CCGGDDD",
-      "BBBEEED",
-      "BFFFFEE",
-      "BOF"
+      "AAOHHH",
+      "AABHFH",
+      "AABFFFF",
+      "BBBCCCC",
+      "GGDEEEC",
+      "GGDDDEE",
+      "GOD"
     ]
   ],
   [
     "MAR31",
     [
-      "GGOBBB",
-      "GGEEEB",
-      "GEEHHBD",
-      "CAAHDDD",
-      "CAAHHFD",
-      "CAAFFFF",
-      "CCO"
+      "AAOGGD",
+      "AABGGD",
+      "AABGDDD",
+      "BBBCCCC",
+      "HHFEEEC",
+      "HFFFFEE",
+      "HHO"
     ]
   ],
   [
     "APR1",
     [
-      "BBBOED",
-      "HHBEED",
-      "OHBEDDD",
-      "HHFEAAA",
-      "GFFCAAA",
-      "GGFCCCC",
-      "GGF"
+      "GGHOHD",
+      "GGHHHD",
+      "OGEEDDD",
+      "EEECCCC",
+      "AABBBFC",
+      "AABFFFF",
+      "AAB"
     ]
   ],
   [
     "APR2",
     [
-      "BBBOED",
-      "BHHEED",
-      "BOHEDDD",
-      "FHHEAAA",
-      "FFGCAAA",
-      "FGGCCCC",
-      "FGG"
+      "GGHOHD",
+      "GGHHHD",
+      "GOEEDDD",
+      "EEECCCC",
+      "AABBBFC",
+      "AABFFFF",
+      "AAB"
     ]
   ],
   [
     "APR3",
     [
-      "BBBOHH",
-      "BFFFFH",
-      "BEOFHHC",
-      "EEGCCCC",
-      "EDGGAAA",
-      "EDGGAAA",
-      "DDD"
+      "GEEOHH",
+      "GGEEEH",
+      "GGOCHHD",
+      "CCCCDDD",
+      "AABBBFD",
+      "AABFFFF",
+      "AAB"
     ]
   ],
   [
     "APR4",
     [
-      "GGGODF",
-      "GGDDDF",
-      "EEEODFF",
-      "AAEEHFH",
-      "AABCHHH",
-      "AABCCCC",
-      "BBB"
+      "GGGOHH",
+      "GGEEEH",
+      "CEEOHHD",
+      "CCCCDDD",
+      "AABBBFD",
+      "AABFFFF",
+      "AAB"
     ]
   ],
   [
     "APR5",
     [
-      "AAAOGG",
-      "AAADGG",
-      "EDDDOGF",
-      "EEHDHFF",
-      "BEHHHCF",
-      "BECCCCF",
-      "BBB"
-    ]
-  ],
-  [
-    "APR6",
-    [
-      "AAAOGG",
-      "AAADGG",
-      "EDDDGOF",
-      "EEHDHFF",
-      "BEHHHCF",
-      "BECCCCF",
-      "BBB"
-    ]
-  ],
-  [
-    "APR7",
-    [
-      "BBBOHH",
-      "BFFFFH",
-      "BGGFHHO",
-      "GGGEEED",
-      "AAEEDDD",
-      "AACCCCD",
-      "AAC"
-    ]
-  ],
-  [
-    "APR8",
-    [
-      "AAAOEF",
-      "AAAEEF",
-      "HHCEDFF",
-      "OHCEDFB",
-      "HHCDDDB",
-      "GGCCBBB",
-      "GGG"
-    ]
-  ],
-  [
-    "APR9",
-    [
-      "BBBOED",
-      "BGGEED",
-      "BGGEDDD",
-      "FOGEAAA",
-      "FHHCAAA",
-      "FFHCCCC",
-      "FHH"
-    ]
-  ],
-  [
-    "APR10",
-    [
-      "BBBOAA",
-      "BEGGAA",
-      "BEGGAAD",
-      "EEOGDDD",
+      "BBBOGG",
+      "BEAAGG",
+      "BEAAOGD",
+      "EEAADDD",
       "ECCCCFD",
       "HCHFFFF",
       "HHH"
     ]
   ],
   [
+    "APR6",
+    [
+      "BBBOGG",
+      "BEAAGG",
+      "BEAAGOD",
+      "EEAADDD",
+      "ECCCCFD",
+      "HCHFFFF",
+      "HHH"
+    ]
+  ],
+  [
+    "APR7",
+    [
+      "BBBOGG",
+      "AABDGG",
+      "AABDGEO",
+      "AADDDEE",
+      "HHCCCCE",
+      "HFFFFCE",
+      "HHF"
+    ]
+  ],
+  [
+    "APR8",
+    [
+      "BBBOED",
+      "GGBEED",
+      "GGBEDDD",
+      "OGFEAAA",
+      "HHFCAAA",
+      "HFFCCCC",
+      "HHF"
+    ]
+  ],
+  [
+    "APR9",
+    [
+      "BBBOED",
+      "GGBEED",
+      "GGBEDDD",
+      "GOFEAAA",
+      "HHFCAAA",
+      "HFFCCCC",
+      "HHF"
+    ]
+  ],
+  [
+    "APR10",
+    [
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEOGGAA",
+      "HHGGGAA",
+      "HFFFFAA",
+      "HHF"
+    ]
+  ],
+  [
     "APR11",
     [
-      "BBBOEE",
-      "BDEEEF",
-      "BDDDFFC",
-      "HDHOGFC",
-      "HHHGGFC",
-      "AAAGGCC",
-      "AAA"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFOGAA",
+      "HHFGGAA",
+      "HFFGGAA",
+      "HHF"
     ]
   ],
   [
     "APR12",
     [
-      "BBBOGG",
-      "AABEGG",
-      "AABEGCC",
-      "AAEEODC",
-      "HHEDDDC",
-      "HFFFFDC",
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFGOAA",
+      "HHFGGAA",
+      "HFFGGAA",
       "HHF"
     ]
   ],
@@ -1229,9 +1241,9 @@
       "BBBOCD",
       "BCCCCD",
       "BEEEDDD",
-      "EEAAAOG",
-      "HHAAAGG",
-      "HFFFFGG",
+      "EEFAAOG",
+      "HHFAAGG",
+      "HFFAAGG",
       "HHF"
     ]
   ],
@@ -1241,46 +1253,46 @@
       "BBBOCD",
       "BCCCCD",
       "BEEEDDD",
-      "EEFHHGO",
-      "AAFFHGG",
-      "AAFHHGG",
-      "AAF"
+      "EEFAAGO",
+      "HHFAAGG",
+      "HFFAAGG",
+      "HHF"
     ]
   ],
   [
     "APR15",
     [
-      "AAAOHH",
-      "AAAEEH",
-      "CEEEHHD",
-      "CCCCDDD",
-      "OGBBBFD",
-      "GGBFFFF",
-      "GGB"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "OGFFHAA",
+      "GGFHHAA",
+      "GGF"
     ]
   ],
   [
     "APR16",
     [
-      "FGGOED",
-      "FGGEED",
-      "FFGEDDD",
-      "FHHEAAA",
-      "BOHCAAA",
-      "BHHCCCC",
-      "BBB"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "GOFFHAA",
+      "GGFHHAA",
+      "GGF"
     ]
   ],
   [
     "APR17",
     [
-      "HHFOED",
-      "HFFEED",
-      "HHFEDDD",
-      "CCFEBBB",
-      "CGOAAAB",
-      "CGGAAAB",
-      "CGG"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEGGGAA",
+      "HHOGGAA",
+      "HFFFFAA",
+      "HHF"
     ]
   ],
   [
@@ -1298,73 +1310,73 @@
   [
     "APR19",
     [
-      "AAAOHH",
-      "AAAEEH",
-      "CEEEHHD",
-      "CCCCDDD",
-      "BGGGOFD",
-      "BGGFFFF",
-      "BBB"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "GFFHOAA",
+      "GGFHHAA",
+      "GGF"
     ]
   ],
   [
     "APR20",
     [
-      "CAAOED",
-      "CAAEED",
-      "CAAEDDD",
-      "CCFEBHH",
-      "FFFFBOH",
-      "GGBBBHH",
-      "GGG"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFAAHH",
+      "GFFAAOH",
+      "GGFAAHH",
+      "GGF"
     ]
   ],
   [
     "APR21",
     [
-      "BBBOED",
-      "AABEED",
-      "AABEDDD",
-      "AAFEGGG",
-      "HHFCGGO",
-      "HFFCCCC",
-      "HHF"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFAAHH",
+      "GFFAAHO",
+      "GGFAAHH",
+      "GGF"
     ]
   ],
   [
     "APR22",
     [
-      "BBBOGG",
-      "BAAAGG",
-      "BAAAEGF",
-      "CCCCEFF",
-      "HHDCEEF",
-      "OHDDDEF",
-      "HHD"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFGGAA",
+      "HHFGGAA",
+      "OHFFGAA",
+      "HHF"
     ]
   ],
   [
     "APR23",
     [
-      "FHHOED",
-      "FFHEED",
-      "FHHEDDD",
-      "FGGEAAA",
-      "BGGCAAA",
-      "BOGCCCC",
-      "BBB"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFGGAA",
+      "HHFGGAA",
+      "HOFFGAA",
+      "HHF"
     ]
   ],
   [
     "APR24",
     [
-      "GGHOHB",
-      "GGHHHB",
-      "FGEBBBC",
-      "FFECCCC",
-      "FDEEAAA",
-      "FDOEAAA",
-      "DDD"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "FFFFHAA",
+      "GGOHHAA",
+      "GGG"
     ]
   ],
   [
@@ -1373,22 +1385,22 @@
       "BBBOCD",
       "BCCCCD",
       "BEEEDDD",
-      "GGGEEHH",
-      "GGFFFFH",
-      "AAAOFHH",
-      "AAA"
+      "EEFGGAA",
+      "HHFGGAA",
+      "HFFOGAA",
+      "HHF"
     ]
   ],
   [
     "APR26",
     [
-      "AAAOGG",
-      "AAAGGG",
-      "BBBFFFF",
-      "BECDFHH",
-      "BECDDDH",
-      "EECDOHH",
-      "ECC"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFGGAA",
+      "HHFGGAA",
+      "HFFGOAA",
+      "HHF"
     ]
   ],
   [
@@ -1397,9 +1409,9 @@
       "BBBOCD",
       "BCCCCD",
       "BEEEDDD",
-      "EEAAAGG",
-      "HHAAAGG",
-      "HFFFFOG",
+      "EEFAAGG",
+      "HHFAAGG",
+      "HFFAAOG",
       "HHF"
     ]
   ],
@@ -1409,58 +1421,58 @@
       "BBBOCD",
       "BCCCCD",
       "BEEEDDD",
-      "EEFHHGG",
-      "FFFFHGG",
-      "AAAHHGO",
-      "AAA"
+      "EEFAAGG",
+      "HHFAAGG",
+      "HFFAAGO",
+      "HHF"
     ]
   ],
   [
     "APR29",
     [
-      "AAAOHH",
-      "AAAEEH",
-      "CEEEHHD",
-      "CCCCDDD",
-      "GGBBBFD",
-      "GGBFFFF",
-      "OGB"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "GGFFHAA",
+      "GGFHHAA",
+      "OGF"
     ]
   ],
   [
     "APR30",
     [
-      "BBBOCF",
-      "BAAACF",
-      "BAAACFF",
-      "GGGCCFD",
-      "GGEEDDD",
-      "HHHEEED",
-      "HOH"
+      "BBBOCD",
+      "BCCCCD",
+      "BEEEDDD",
+      "EEFHHAA",
+      "GGFFHAA",
+      "GGFHHAA",
+      "GOF"
     ]
   ],
   [
     "MAY1",
     [
-      "FFFFOD",
-      "HHFDDD",
-      "OHBBBDC",
-      "HHBAAAC",
-      "GGBAAAC",
-      "GGEEECC",
-      "GEE"
+      "BBBCOE",
+      "HHBCEE",
+      "OHBCEAA",
+      "HHCCEAA",
+      "GDDDFAA",
+      "GGDFFFF",
+      "GGD"
     ]
   ],
   [
     "MAY2",
     [
-      "BBBDOE",
-      "BDDDEE",
-      "BOFDEGG",
-      "FFFFEGG",
-      "CCCCHGH",
-      "AAACHHH",
-      "AAA"
+      "BBBCOE",
+      "HHBCEE",
+      "HOBCEAA",
+      "HHCCEAA",
+      "GDDDFAA",
+      "GGDFFFF",
+      "GGD"
     ]
   ],
   [
@@ -1478,13 +1490,13 @@
   [
     "MAY4",
     [
-      "FFFFOE",
-      "AAFHHE",
-      "AADOHEE",
-      "AADHHGE",
-      "BDDDCGG",
-      "BCCCCGG",
-      "BBB"
+      "CBBBOE",
+      "CBHHEE",
+      "CBHOEAA",
+      "CCHHEAA",
+      "GDDDFAA",
+      "GGDFFFF",
+      "GGD"
     ]
   ],
   [
@@ -1502,49 +1514,49 @@
   [
     "MAY6",
     [
-      "AAACOE",
-      "AAACEE",
-      "BBBCEOG",
-      "BDCCEGG",
-      "BDDDFGG",
-      "HDHFFFF",
-      "HHH"
+      "AAAHOH",
+      "AAAHHH",
+      "EDDDGOF",
+      "EEDGGFF",
+      "BEDGGCF",
+      "BECCCCF",
+      "BBB"
     ]
   ],
   [
     "MAY7",
     [
-      "GEEEOB",
-      "GGDEEB",
-      "GGDBBBO",
-      "CDDDHHH",
-      "CCCCHFH",
-      "AAAFFFF",
-      "AAA"
+      "FFFFOD",
+      "HFHDDD",
+      "HHHGGDO",
+      "EEGGGAA",
+      "BEEECAA",
+      "BCCCCAA",
+      "BBB"
     ]
   ],
   [
     "MAY8",
     [
-      "AAAFOE",
-      "AAAFEE",
-      "HHFFECC",
-      "OHDFEBC",
-      "HHDDDBC",
-      "GGDBBBC",
-      "GGG"
+      "FFFFOD",
+      "GGFDDD",
+      "GGECHDH",
+      "OGECHHH",
+      "BEECAAA",
+      "BECCAAA",
+      "BBB"
     ]
   ],
   [
     "MAY9",
     [
-      "AAAFOD",
-      "AAAFFD",
-      "CHHFDDD",
-      "COHFBBB",
-      "CHHGGGB",
-      "CCEEGGB",
-      "EEE"
+      "FFFFOD",
+      "GGFDDD",
+      "GGECHDH",
+      "GOECHHH",
+      "BEECAAA",
+      "BECCAAA",
+      "BBB"
     ]
   ],
   [
@@ -1562,37 +1574,37 @@
   [
     "MAY11",
     [
-      "AAGGOD",
-      "AAGGGD",
-      "AAEEDDD",
-      "EEEOFHH",
-      "BCFFFFH",
-      "BCCCCHH",
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHGOAAA",
+      "BGGCAAA",
+      "BGGCCCC",
       "BBB"
     ]
   ],
   [
     "MAY12",
     [
-      "AAAFOD",
-      "AAAFFD",
-      "BBBFDDD",
-      "BGGFOEE",
-      "BGGEEEC",
-      "HGHCCCC",
-      "HHH"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHGGOAA",
+      "BGGGCAA",
+      "BCCCCAA",
+      "BBB"
     ]
   ],
   [
     "MAY13",
     [
-      "AAABOE",
-      "AAABEE",
-      "CBBBEHH",
-      "CCCCEOH",
-      "GDDDFHH",
-      "GGDFFFF",
-      "GGD"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHAAAOG",
+      "BCAAAGG",
+      "BCCCCGG",
+      "BBB"
     ]
   ],
   [
@@ -1601,46 +1613,46 @@
       "FFFFOD",
       "HHFEED",
       "HEEEDDD",
-      "HHCBBBO",
-      "GGCBAAA",
-      "GGCBAAA",
-      "GCC"
+      "HHAAAGO",
+      "BCAAAGG",
+      "BCCCCGG",
+      "BBB"
     ]
   ],
   [
     "MAY15",
     [
-      "FEEEOB",
-      "FHHEEB",
-      "FFHBBBC",
-      "FHHAAAC",
-      "OGDAAAC",
-      "GGDDDCC",
-      "GGD"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "OGCAAAB",
+      "GGCAAAB",
+      "GGC"
     ]
   ],
   [
     "MAY16",
     [
-      "FFFFOE",
-      "DFGGGE",
-      "DDDGGEE",
-      "DHHAAAE",
-      "BOHAAAC",
-      "BHHCCCC",
-      "BBB"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "GOCAAAB",
+      "GGCAAAB",
+      "GGC"
     ]
   ],
   [
     "MAY17",
     [
-      "AAABOE",
-      "AAABEE",
-      "FBBBECC",
-      "FFHHEGC",
-      "FDOHGGC",
-      "FDHHGGC",
-      "DDD"
+      "FFFFOD",
+      "CCFEED",
+      "CEEEDDD",
+      "CHHHBAA",
+      "CHOHBAA",
+      "GGBBBAA",
+      "GGG"
     ]
   ],
   [
@@ -1658,70 +1670,70 @@
   [
     "MAY19",
     [
-      "AAACOE",
-      "AAACEE",
-      "BBBCEGG",
-      "BDCCEGG",
-      "BDDDOFG",
-      "HDHFFFF",
-      "HHH"
+      "BBBFOD",
+      "BFFFFD",
+      "BEEEDDD",
+      "EECHHAA",
+      "GGCHOAA",
+      "GGCHHAA",
+      "GCC"
     ]
   ],
   [
     "MAY20",
     [
-      "AAACOE",
-      "AAACEE",
-      "BBBCEGG",
-      "BDCCEGG",
-      "BDDDFOG",
-      "HDHFFFF",
-      "HHH"
+      "BBBFOD",
+      "BFFFFD",
+      "BEEEDDD",
+      "EECAAHH",
+      "GGCAAOH",
+      "GGCAAHH",
+      "GCC"
     ]
   ],
   [
     "MAY21",
     [
-      "FBBBOE",
-      "FHHBDE",
-      "FFHBDEE",
-      "FHHDDDE",
-      "CCCCGGO",
-      "AAACGGG",
-      "AAA"
+      "BBBFOD",
+      "BFFFFD",
+      "BEEEDDD",
+      "EECAAHH",
+      "GGCAAHO",
+      "GGCAAHH",
+      "GCC"
     ]
   ],
   [
     "MAY22",
     [
-      "AAAFOE",
-      "AAAFEE",
-      "GGFFEBC",
-      "GGGFEBC",
-      "HHDBBBC",
-      "OHDDDCC",
-      "HHD"
+      "BBBFOD",
+      "BFFFFD",
+      "BEEEDDD",
+      "EECCGAA",
+      "HHCGGAA",
+      "OHCGGAA",
+      "HHC"
     ]
   ],
   [
     "MAY23",
     [
-      "FAAAOE",
-      "FAAADE",
-      "FFDDDEE",
-      "FGGHDHE",
-      "BGGHHHC",
-      "BOGCCCC",
-      "BBB"
+      "BBBFOD",
+      "BFFFFD",
+      "BEEEDDD",
+      "EECCGAA",
+      "HHCGGAA",
+      "HOCGGAA",
+      "HHC"
     ]
   ],
   [
     "MAY24",
     [
-      "FBBBOE",
-      "FHHBDE",
-      "FFHBDEE",
-      "FHHDDDE",
+      "FFFFOE",
+      "BHFHDE",
+      "BHHHDEE",
+      "BBBDDDE",
       "CCCCAAA",
       "GGOCAAA",
       "GGG"
@@ -1730,25 +1742,25 @@
   [
     "MAY25",
     [
-      "FFFFOD",
-      "EEFDDD",
-      "CEEEHDH",
-      "CCCCHHH",
-      "AABBBGG",
-      "AABOGGG",
-      "AAB"
+      "FFFFOE",
+      "BHFHDE",
+      "BHHHDEE",
+      "BBBDDDE",
+      "CCCCAAA",
+      "CGGOAAA",
+      "GGG"
     ]
   ],
   [
     "MAY26",
     [
-      "AAAEOF",
-      "AAAEFF",
-      "BBBEEFC",
-      "BGGDEFC",
-      "BGGDDDC",
-      "HGHDOCC",
-      "HHH"
+      "FFFFOE",
+      "BHFHDE",
+      "BHHHDEE",
+      "BBBDDDE",
+      "CCCCGGG",
+      "AAACOGG",
+      "AAA"
     ]
   ],
   [
@@ -1757,10 +1769,10 @@
       "FFFFOD",
       "HHFEED",
       "HEEEDDD",
-      "HHAAAGG",
-      "BCAAAGG",
-      "BCCCCOG",
-      "BBB"
+      "HHBBBGG",
+      "CCCCBGG",
+      "AAACBOG",
+      "AAA"
     ]
   ],
   [
@@ -1769,34 +1781,34 @@
       "FFFFOD",
       "HHFEED",
       "HEEEDDD",
-      "HHCBAAA",
-      "GGCBAAA",
-      "GGCBBBO",
-      "GCC"
+      "HHBBBGG",
+      "CCCCBGG",
+      "AAACBGO",
+      "AAA"
     ]
   ],
   [
     "MAY29",
     [
-      "FEEEOB",
-      "FHHEEB",
-      "FFHBBBC",
-      "FHHAAAC",
-      "GGDAAAC",
-      "GGDDDCC",
-      "OGD"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "GGCAAAB",
+      "GGCAAAB",
+      "OGC"
     ]
   ],
   [
     "MAY30",
     [
-      "BBBFOD",
-      "BFFFFD",
-      "BGGEDDD",
-      "GGGEEAA",
-      "CCCCEAA",
-      "HHHCEAA",
-      "HOH"
+      "FFFFOD",
+      "HHFEED",
+      "HEEEDDD",
+      "HHCCBBB",
+      "GGCAAAB",
+      "GGCAAAB",
+      "GOC"
     ]
   ],
   [
@@ -1805,166 +1817,166 @@
       "FFFFOD",
       "HHFEED",
       "HEEEDDD",
-      "HHBBBGG",
-      "AABCGGG",
-      "AABCCCC",
-      "AAO"
+      "HHBBBAA",
+      "CCCCBAA",
+      "GGGCBAA",
+      "GGO"
     ]
   ],
   [
     "JUN1",
     [
-      "GGAAAO",
-      "GGAAAE",
-      "OGHHEEF",
-      "BBBHEFF",
-      "BDHHECF",
-      "BDCCCCF",
-      "DDD"
+      "GGEEEO",
+      "GGCCEE",
+      "OGDCBBB",
+      "DDDCBAA",
+      "HHDCBAA",
+      "HFFFFAA",
+      "HHF"
     ]
   ],
   [
     "JUN2",
     [
-      "CCEEEO",
-      "CHHDEE",
-      "COHDDDF",
-      "CHHDGFF",
-      "BAAAGGF",
-      "BAAAGGF",
-      "BBB"
+      "GGEEEO",
+      "GGCCEE",
+      "GODCBBB",
+      "DDDCBAA",
+      "HHDCBAA",
+      "HFFFFAA",
+      "HHF"
     ]
   ],
   [
     "JUN3",
     [
-      "GGBBBO",
-      "GGHHBF",
-      "GEOHBFC",
-      "EEHHFFC",
-      "EDAAAFC",
-      "EDAAACC",
-      "DDD"
+      "CDEEEO",
+      "CDDDEE",
+      "CDOGBBB",
+      "CCGGBAA",
+      "HHGGBAA",
+      "HFFFFAA",
+      "HHF"
     ]
   ],
   [
     "JUN4",
     [
-      "AAAGGO",
-      "AAAGGE",
-      "BBBOGEE",
-      "BDCCCCE",
-      "BDDDFCE",
-      "HDHFFFF",
-      "HHH"
+      "CDEEEO",
+      "CDDDEE",
+      "CDGOBBB",
+      "CCGGBAA",
+      "HHGGBAA",
+      "HFFFFAA",
+      "HHF"
     ]
   ],
   [
     "JUN5",
     [
-      "DFFFFO",
-      "DDDFHH",
-      "DBBBOHC",
-      "AAABHHC",
-      "AAABEEC",
-      "GGEEECC",
-      "GGG"
+      "CCEEEO",
+      "CEEDHH",
+      "CDDDOHF",
+      "CAADHHF",
+      "BAAGGFF",
+      "BAAGGGF",
+      "BBB"
     ]
   ],
   [
     "JUN6",
     [
       "CCEEEO",
-      "CAAAEE",
-      "CAAADOF",
-      "CGDDDFF",
-      "BGGHDHF",
-      "BGGHHHF",
+      "CEEDHH",
+      "CDDDHOF",
+      "CAADHHF",
+      "BAAGGFF",
+      "BAAGGGF",
       "BBB"
     ]
   ],
   [
     "JUN7",
     [
-      "AABBBO",
-      "AABHHH",
-      "AABHFHO",
-      "EEFFFFD",
-      "GEEEDDD",
-      "GGCCCCD",
-      "GGC"
+      "CCEEEO",
+      "CAADEE",
+      "CAADDDO",
+      "CAADHHH",
+      "BGGGHFH",
+      "BGGFFFF",
+      "BBB"
     ]
   ],
   [
     "JUN8",
     [
-      "AAAFEO",
-      "AAAFEE",
-      "HHFFDEC",
-      "OHBFDEC",
-      "HHBDDDC",
-      "GGBBBCC",
-      "GGG"
+      "AAEEEO",
+      "AADCEE",
+      "AADCCCC",
+      "ODDDHHH",
+      "BGGGHFH",
+      "BGGFFFF",
+      "BBB"
     ]
   ],
   [
     "JUN9",
     [
-      "BBBDGO",
-      "BDDDGG",
-      "BHHDGGC",
-      "FOHAAAC",
-      "FHHAAAC",
-      "FFEEECC",
-      "FEE"
+      "CCEEEO",
+      "CGGDEE",
+      "CGGDDDF",
+      "COGDHHF",
+      "BAAAHFF",
+      "BAAAHHF",
+      "BBB"
     ]
   ],
   [
     "JUN10",
     [
-      "GGAAAO",
-      "GGAAAF",
-      "GEHHFFC",
-      "EEOHBFC",
-      "EDHHBFC",
-      "EDBBBCC",
-      "DDD"
+      "CGEEEO",
+      "CGGDEE",
+      "CGGDDDF",
+      "CCODHHF",
+      "BAAAHFF",
+      "BAAAHHF",
+      "BBB"
     ]
   ],
   [
     "JUN11",
     [
-      "GGAAAO",
-      "GGAAAF",
-      "GECHHFF",
-      "EECOHFB",
-      "EDCHHFB",
-      "EDCCBBB",
-      "DDD"
+      "CDEEEO",
+      "CDDDEE",
+      "CDBHHGG",
+      "CCBOHGG",
+      "BBBHHFG",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JUN12",
     [
-      "AAEEEO",
-      "AACCEE",
-      "AACFFFF",
-      "GGCDOFB",
-      "GGCDDDB",
-      "HGHDBBB",
-      "HHH"
+      "CDEEEO",
+      "CDDDEE",
+      "CDBHHGG",
+      "CCBHOGG",
+      "BBBHHFG",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JUN13",
     [
-      "CCEEEO",
-      "CEEDDD",
-      "CAAADHH",
-      "CAAADOH",
-      "BGGGFHH",
-      "BGGFFFF",
-      "BBB"
+      "CDEEEO",
+      "CDDDEE",
+      "CDBGGHH",
+      "CCBGGOH",
+      "BBBGFHH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
@@ -1982,105 +1994,105 @@
   [
     "JUN15",
     [
-      "AABBBO",
-      "AABHHH",
-      "AABHEHF",
-      "CCCCEFF",
-      "OGDCEEF",
-      "GGDDDEF",
-      "GGD"
+      "CCEEEO",
+      "CDDDEE",
+      "CBDGGHH",
+      "CBDGGGH",
+      "OBBBFHH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "JUN16",
     [
-      "FCCCCO",
-      "FCAAAE",
-      "FFAAAEE",
-      "FHHGGDE",
-      "BOHGGDE",
-      "BHHGDDD",
+      "CCEEEO",
+      "CEEDGG",
+      "CDDDGGF",
+      "CHHDGFF",
+      "BOHAAAF",
+      "BHHAAAF",
       "BBB"
     ]
   ],
   [
     "JUN17",
     [
-      "AAABCO",
-      "AAABCE",
-      "FBBBCEE",
-      "FFHHCCE",
-      "FDOHGGE",
-      "FDHHGGG",
-      "DDD"
+      "CCEEEO",
+      "CEEDGG",
+      "CDDDGGF",
+      "CHHDGFF",
+      "BHOAAAF",
+      "BHHAAAF",
+      "BBB"
     ]
   ],
   [
     "JUN18",
     [
-      "CDEEEO",
-      "CDDDEE",
-      "CDBFFFF",
-      "CCBHHFG",
-      "BBBOHGG",
-      "AAAHHGG",
-      "AAA"
+      "ECCCCO",
+      "EDDDCF",
+      "EEDFFFF",
+      "GEDHHAA",
+      "GGBOHAA",
+      "GGBHHAA",
+      "BBB"
     ]
   ],
   [
     "JUN19",
     [
-      "AAEEEO",
-      "AACCEE",
-      "AACBBBD",
-      "GGCBDDD",
-      "GGCBOFD",
-      "HGHFFFF",
-      "HHH"
+      "ECCCCO",
+      "EDDDCF",
+      "EEDFFFF",
+      "GEDHHAA",
+      "GGBHOAA",
+      "GGBHHAA",
+      "BBB"
     ]
   ],
   [
     "JUN20",
     [
-      "DFFFFO",
-      "DDDFGG",
-      "DEEEGGG",
-      "EEAAAHH",
-      "BCAAAOH",
-      "BCCCCHH",
+      "ECCCCO",
+      "EDDDCF",
+      "EEDFFFF",
+      "GEDAAHH",
+      "GGBAAOH",
+      "GGBAAHH",
       "BBB"
     ]
   ],
   [
     "JUN21",
     [
-      "CGEEEO",
-      "CGGFEE",
-      "CGGFBBB",
-      "CCFFBHH",
-      "AADFBHO",
-      "AADDDHH",
-      "AAD"
+      "ECCCCO",
+      "EDDDCF",
+      "EEDFFFF",
+      "GEDAAHH",
+      "GGBAAHO",
+      "GGBAAHH",
+      "BBB"
     ]
   ],
   [
     "JUN22",
     [
-      "AAABFO",
-      "AAABFF",
-      "CBBBFGG",
-      "CCCCFGG",
-      "HHDEEEG",
-      "OHDDDEE",
-      "HHD"
+      "DCCCCO",
+      "DDDHCH",
+      "DEEHHHF",
+      "GGEEEFF",
+      "GGBAAAF",
+      "OGBAAAF",
+      "BBB"
     ]
   ],
   [
     "JUN23",
     [
-      "BBBDGO",
-      "BDDDGG",
-      "BEEDGGF",
+      "DBBBGO",
+      "DDDBGG",
+      "DEEBGGF",
       "CCEEEFF",
       "CHHAAAF",
       "COHAAAF",
@@ -2090,21 +2102,21 @@
   [
     "JUN24",
     [
-      "AAEEEO",
-      "AABDEE",
-      "AABDDDF",
-      "BBBDHHF",
-      "CCCCHFF",
-      "GGOCHHF",
-      "GGG"
+      "DBBBGO",
+      "DDDBGG",
+      "DEEBGGF",
+      "CCEEEFF",
+      "CHHAAAF",
+      "CHOAAAF",
+      "CHH"
     ]
   ],
   [
     "JUN25",
     [
-      "BBBDEO",
-      "BDDDEE",
-      "BGHDHEC",
+      "DBBBEO",
+      "DDDBEE",
+      "DGHBHEC",
       "GGHHHEC",
       "GGFFFFC",
       "AAAOFCC",
@@ -2114,73 +2126,73 @@
   [
     "JUN26",
     [
-      "AAAGGO",
-      "AAAGGG",
-      "BBBFFFF",
-      "BECDFHH",
-      "BECDDDH",
-      "EECDOHH",
-      "ECC"
+      "DBBBEO",
+      "DDDBEE",
+      "DGHBHEC",
+      "GGHHHEC",
+      "GGFFFFC",
+      "AAAFOCC",
+      "AAA"
     ]
   ],
   [
     "JUN27",
     [
-      "AABBBO",
-      "AABEEE",
-      "AABDCEE",
-      "FDDDCGG",
-      "FHHDCGG",
-      "FFHCCOG",
-      "FHH"
+      "CCEEEO",
+      "CHHFEE",
+      "CHFFBBB",
+      "CHHFBGG",
+      "AADFBGG",
+      "AADDDOG",
+      "AAD"
     ]
   ],
   [
     "JUN28",
     [
-      "AAADEO",
-      "AAADEE",
-      "HHDDDEB",
-      "HFFFFEB",
-      "HHCFBBB",
-      "GGCCCCO",
-      "GGG"
+      "CCEEEO",
+      "CHHFEE",
+      "CHFFBBB",
+      "CHHFBGG",
+      "AADFBGG",
+      "AADDDGO",
+      "AAD"
     ]
   ],
   [
     "JUN29",
     [
-      "AABBBO",
-      "AABHHH",
-      "AABHEHF",
-      "CCCCEFF",
-      "GGDCEEF",
-      "GGDDDEF",
+      "CCEEEO",
+      "CHHFEE",
+      "CHFFBBB",
+      "CHHFBAA",
+      "GGDFBAA",
+      "GGDDDAA",
       "OGD"
     ]
   ],
   [
     "JUN30",
     [
-      "GGAAAO",
-      "GGAAAF",
-      "GEEEDFF",
-      "EEDDDFB",
-      "CCCCDFB",
-      "HHHCBBB",
-      "HOH"
+      "CCEEEO",
+      "CHHFEE",
+      "CHFFBBB",
+      "CHHFBAA",
+      "GGDFBAA",
+      "GGDDDAA",
+      "GOD"
     ]
   ],
   [
     "JUL1",
     [
-      "GGGHHH",
-      "OGGHFH",
-      "OECFFFF",
-      "EECAAAB",
-      "EDCAAAB",
-      "EDCCBBB",
-      "DDD"
+      "DDDGGG",
+      "ODCFGG",
+      "ODCFFAA",
+      "HHCFBAA",
+      "HCCFBAA",
+      "HHEEBBB",
+      "EEE"
     ]
   ],
   [
@@ -2198,37 +2210,37 @@
   [
     "JUL3",
     [
-      "HHAAAD",
-      "OHAAAD",
-      "HHOFDDD",
-      "GFFFFCB",
-      "GGCCCCB",
-      "GGEEBBB",
+      "FFFFGG",
+      "OFHHGG",
+      "CCOHGAA",
+      "CDHHBAA",
+      "CDDDBAA",
+      "CDEEBBB",
       "EEE"
     ]
   ],
   [
     "JUL4",
     [
-      "BBBAAA",
-      "OEBAAA",
-      "EEBOFCC",
-      "EDFFFFC",
-      "EDDDGGC",
-      "HDHGGGC",
-      "HHH"
+      "FFFFGG",
+      "OFHHGG",
+      "CCHOGAA",
+      "CDHHBAA",
+      "CDDDBAA",
+      "CDEEBBB",
+      "EEE"
     ]
   ],
   [
     "JUL5",
     [
-      "HHAAGG",
-      "OHAAGG",
-      "HHAAOGD",
-      "FFFFDDD",
-      "BCFEEED",
-      "BCCCCEE",
-      "BBB"
+      "DDDAAA",
+      "ODFAAA",
+      "EDFBOGG",
+      "EFFBGGG",
+      "EEFBBBC",
+      "HEHCCCC",
+      "HHH"
     ]
   ],
   [
@@ -2246,265 +2258,265 @@
   [
     "JUL7",
     [
-      "HHBBBD",
-      "OHBDDD",
-      "HHBEEDO",
-      "CEEEGGG",
-      "CCCCFGG",
-      "AAAFFFF",
-      "AAA"
+      "DDDAAA",
+      "ODFAAA",
+      "EDFCCGO",
+      "EFFCBGG",
+      "EEFCBGG",
+      "HEHCBBB",
+      "HHH"
     ]
   ],
   [
     "JUL8",
     [
-      "FFFFDE",
-      "OFDDDE",
-      "HHCCDEE",
-      "OHCBBBE",
-      "HHCBAAA",
-      "GGCBAAA",
-      "GGG"
+      "GGGCCF",
+      "OGGECF",
+      "HHEECFF",
+      "OHEDCFB",
+      "HHEDDDB",
+      "AAADBBB",
+      "AAA"
     ]
   ],
   [
     "JUL9",
     [
-      "BBBAAA",
-      "OEBAAA",
-      "EEBDDDF",
-      "EOCCDFF",
-      "EGCHDHF",
-      "GGCHHHF",
-      "GGC"
+      "GGGCCF",
+      "OGGECF",
+      "HHEECFF",
+      "HOEDCFB",
+      "HHEDDDB",
+      "AAADBBB",
+      "AAA"
     ]
   ],
   [
     "JUL10",
     [
-      "DDDAAA",
-      "ODCAAA",
-      "EDCCCCF",
-      "EEOGHHF",
-      "BEGGHFF",
-      "BEGGHHF",
-      "BBB"
+      "HHGGCC",
+      "OHGGCF",
+      "HHGDCFF",
+      "AAODCFB",
+      "AADDDFB",
+      "AAEEBBB",
+      "EEE"
     ]
   ],
   [
     "JUL11",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFBBBC",
-      "EFFOGBC",
-      "EEFGGBC",
-      "HEHGGCC",
-      "HHH"
+      "HHGGGF",
+      "OHGGDF",
+      "HHDDDFF",
+      "AACODFB",
+      "AACCCCB",
+      "AAEEBBB",
+      "EEE"
     ]
   ],
   [
     "JUL12",
     [
-      "BBBAAA",
-      "OEBAAA",
-      "EEBFFFF",
-      "EHHHOFD",
-      "EHCHDDD",
-      "GGCCCCD",
-      "GGG"
+      "FFFFGE",
+      "OFDGGE",
+      "DDDGGEE",
+      "AADHOHE",
+      "AABHHHC",
+      "AABCCCC",
+      "BBB"
     ]
   ],
   [
     "JUL13",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFCBBB",
-      "EFFCBOG",
-      "EEFCBGG",
-      "HEHCCGG",
-      "HHH"
+      "FFFFGG",
+      "OFDEGG",
+      "DDDEGHH",
+      "AADEEOH",
+      "AABCEHH",
+      "AABCCCC",
+      "BBB"
     ]
   ],
   [
     "JUL14",
     [
-      "DDDBBB",
-      "ODFBGG",
-      "EDFBGGG",
-      "EFFAAAO",
-      "EEFAAAC",
-      "HEHCCCC",
-      "HHH"
+      "FFFFGG",
+      "OFDEGG",
+      "DDDEGHH",
+      "AADEEHO",
+      "AABCEHH",
+      "AABCCCC",
+      "BBB"
     ]
   ],
   [
     "JUL15",
     [
-      "HHAAAD",
-      "OHAAAD",
-      "HHEEDDD",
-      "EEEFFFF",
-      "OGBBBFC",
-      "GGBCCCC",
-      "GGB"
+      "FFFFGE",
+      "OFDGGE",
+      "DDDGGEE",
+      "HHDAAAE",
+      "OHBAAAC",
+      "HHBCCCC",
+      "BBB"
     ]
   ],
   [
     "JUL16",
     [
-      "FFFFDE",
-      "OFDDDE",
-      "CCCCDEE",
-      "CHHAAGE",
-      "BOHAAGG",
-      "BHHAAGG",
+      "FFFFGE",
+      "OFDGGE",
+      "DDDGGEE",
+      "HHDAAAE",
+      "HOBAAAC",
+      "HHBCCCC",
       "BBB"
     ]
   ],
   [
     "JUL17",
     [
-      "DDDAAA",
-      "ODCAAA",
-      "EDCCCCF",
-      "EEHHGFF",
-      "BEOHGGF",
-      "BEHHGGF",
+      "FFFFDE",
+      "OFDDDE",
+      "CCCCDEE",
+      "CHHAAGE",
+      "BHOAAGG",
+      "BHHAAGG",
       "BBB"
     ]
   ],
   [
     "JUL18",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFGGCC",
-      "EFFGGBC",
-      "EEFOGBC",
-      "HEHBBBC",
-      "HHH"
+      "FFFFDE",
+      "OFDDDE",
+      "CCCCDEE",
+      "CAAHHGE",
+      "BAAOHGG",
+      "BAAHHGG",
+      "BBB"
     ]
   ],
   [
     "JUL19",
     [
-      "CCAAAB",
-      "OCAAAB",
-      "ECGBBBD",
-      "ECGGDDD",
-      "EEGGOFD",
-      "HEHFFFF",
-      "HHH"
+      "FFFFDE",
+      "OFDDDE",
+      "CCCCDEE",
+      "CAAHHGE",
+      "BAAHOGG",
+      "BAAHHGG",
+      "BBB"
     ]
   ],
   [
     "JUL20",
     [
-      "DDDAAA",
-      "ODEAAA",
-      "CDEFFFF",
-      "CEEGFHH",
-      "CEBGGOH",
-      "CCBGGHH",
-      "BBB"
+      "EEEGGG",
+      "OFEEGG",
+      "FFFFBBB",
+      "CCCCBHH",
+      "AADCBOH",
+      "AADDDHH",
+      "AAD"
     ]
   ],
   [
     "JUL21",
     [
-      "HHDDDE",
-      "OHBDEE",
-      "HHBDEGG",
-      "BBBCEGG",
-      "CCCCFGO",
-      "AAAFFFF",
-      "AAA"
+      "EEEGGG",
+      "OFEEGG",
+      "FFFFBBB",
+      "CCCCBHH",
+      "AADCBHO",
+      "AADDDHH",
+      "AAD"
     ]
   ],
   [
     "JUL22",
     [
-      "GGGBBB",
-      "OGGCCB",
-      "AAACEBF",
-      "AAACEFF",
-      "HHDCEEF",
-      "OHDDDEF",
+      "EEEGGG",
+      "OFEEGG",
+      "FFFFBBB",
+      "CCCCBAA",
+      "HHDCBAA",
+      "OHDDDAA",
       "HHD"
     ]
   ],
   [
     "JUL23",
     [
-      "FFFFGE",
-      "OFDGGE",
-      "DDDGGEE",
-      "CCDBBBE",
-      "CHHBAAA",
-      "COHBAAA",
-      "CHH"
+      "EEEGGG",
+      "OFEEGG",
+      "FFFFBBB",
+      "CCCCBAA",
+      "HHDCBAA",
+      "HODDDAA",
+      "HHD"
     ]
   ],
   [
     "JUL24",
     [
-      "DDDAAA",
-      "ODCAAA",
-      "EDCCCCF",
-      "EEGGHHF",
-      "BEGGHFF",
-      "BEOGHHF",
+      "DDDGGG",
+      "ODCGGF",
+      "EDCFFFF",
+      "EECHHAA",
+      "BECCHAA",
+      "BEOHHAA",
       "BBB"
     ]
   ],
   [
     "JUL25",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFBBBC",
-      "EFFGGBC",
-      "EEFGGBC",
-      "HEHOGCC",
-      "HHH"
+      "DDDHHH",
+      "ODEHFH",
+      "CDEFFFF",
+      "CEEGGAA",
+      "CEBGGAA",
+      "CCBOGAA",
+      "BBB"
     ]
   ],
   [
     "JUL26",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFCCCC",
-      "EFFBBBC",
-      "EEFBGGG",
-      "HEHBOGG",
-      "HHH"
+      "DDDHHH",
+      "ODEHFH",
+      "CDEFFFF",
+      "CEEGGAA",
+      "CEBGGAA",
+      "CCBGOAA",
+      "BBB"
     ]
   ],
   [
     "JUL27",
     [
-      "DDDAAA",
-      "ODFAAA",
-      "EDFCBBB",
-      "EFFCBGG",
-      "EEFCBGG",
-      "HEHCCOG",
-      "HHH"
+      "DDDHHH",
+      "ODEHFH",
+      "CDEFFFF",
+      "CEEAAGG",
+      "CEBAAGG",
+      "CCBAAOG",
+      "BBB"
     ]
   ],
   [
     "JUL28",
     [
-      "HHDDDE",
-      "OHBDEE",
-      "HHBDEAA",
-      "BBBCEAA",
-      "CCCCFAA",
-      "GGFFFFO",
-      "GGG"
+      "DDDHHH",
+      "ODEHFH",
+      "CDEFFFF",
+      "CEEAAGG",
+      "CEBAAGG",
+      "CCBAAGO",
+      "BBB"
     ]
   ],
   [
@@ -2513,10 +2525,10 @@
       "HHAAAD",
       "OHAAAD",
       "HHEEDDD",
-      "EEEFFFF",
-      "GGBBBFC",
-      "GGBCCCC",
-      "OGB"
+      "EEEFBBB",
+      "GGFFFFB",
+      "GGCCCCB",
+      "OGC"
     ]
   ],
   [
@@ -2534,61 +2546,61 @@
   [
     "JUL31",
     [
-      "FFFFED",
-      "OGFEED",
-      "GGCEDDD",
-      "GGCEBBB",
-      "HHCAAAB",
-      "HCCAAAB",
-      "HHO"
+      "HHAAAD",
+      "OHAAAD",
+      "HHEEDDD",
+      "EEEFBBB",
+      "GFFFFCB",
+      "GGCCCCB",
+      "GGO"
     ]
   ],
   [
     "AUG1",
     [
-      "HHHCCF",
-      "HOHECF",
-      "OGEECFF",
-      "GGEDCFB",
-      "GGEDDDB",
-      "AAADBBB",
-      "AAA"
+      "HHHAAA",
+      "HOHAAA",
+      "OEFGGGB",
+      "EEFFGGB",
+      "EDFCBBB",
+      "EDFCCCC",
+      "DDD"
     ]
   ],
   [
     "AUG2",
     [
-      "CCHHHD",
-      "COHEHD",
-      "COGEDDD",
-      "CGGEEAA",
-      "BGGFEAA",
-      "BFFFFAA",
+      "HHHAAA",
+      "HOHAAA",
+      "EOFDDDG",
+      "EEFFDGG",
+      "BEFCDGG",
+      "BEFCCCC",
       "BBB"
     ]
   ],
   [
     "AUG3",
     [
-      "HHAAAD",
-      "HOAAAD",
-      "HHOFDDD",
-      "GFFFFCB",
-      "GGCCCCB",
-      "GGEEBBB",
-      "EEE"
+      "HHGGAA",
+      "HOGGAA",
+      "HHOGAAD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "AUG4",
     [
-      "ECCBBB",
-      "EOCHHB",
-      "EECOHBF",
-      "DECHHFF",
-      "DDDAAAF",
-      "DGGAAAF",
-      "GGG"
+      "HHGGAA",
+      "HOGGAA",
+      "HHGOAAD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
@@ -2606,61 +2618,61 @@
   [
     "AUG6",
     [
-      "HHDDDE",
-      "HOBDEE",
-      "HHBDEOG",
-      "BBBCEGG",
-      "CCCCFGG",
-      "AAAFFFF",
-      "AAA"
+      "HHAAGG",
+      "HOAAGG",
+      "HHAAGOD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "AUG7",
     [
-      "HHHDDD",
-      "HOHCDE",
-      "CCCCDEO",
-      "AAGGGEE",
-      "AABGGFE",
-      "AABFFFF",
-      "BBB"
+      "HHHGGF",
+      "HOHGGF",
+      "BBBGFFO",
+      "BCCCCFD",
+      "BCEEDDD",
+      "AAAEEED",
+      "AAA"
     ]
   ],
   [
     "AUG8",
     [
-      "HHHDDD",
-      "HOHCDF",
-      "CCCCDFF",
-      "OGAAAFB",
-      "GGAAAFB",
-      "GGEEBBB",
-      "EEE"
+      "CCCCGF",
+      "COBGGF",
+      "HHBGGFF",
+      "OHBBBFD",
+      "HHEEDDD",
+      "AAAEEED",
+      "AAA"
     ]
   ],
   [
     "AUG9",
     [
-      "CCHHHE",
-      "COHDHE",
-      "CDDDEEF",
-      "COGDEFF",
-      "BGGAAAF",
-      "BGGAAAF",
-      "BBB"
+      "CCCCGF",
+      "COBGGF",
+      "HHBGGFF",
+      "HOBBBFD",
+      "HHEEDDD",
+      "AAAEEED",
+      "AAA"
     ]
   ],
   [
     "AUG10",
     [
-      "BBBAAA",
-      "BOCAAA",
-      "BECCCCF",
-      "EEOGHHF",
-      "EDGGHFF",
-      "EDGGHHF",
-      "DDD"
+      "HHBBBF",
+      "HOBAAF",
+      "HHBAAFF",
+      "EEOAAFD",
+      "GEEEDDD",
+      "GGCCCCD",
+      "GGC"
     ]
   ],
   [
@@ -2678,181 +2690,181 @@
   [
     "AUG12",
     [
-      "BBBAAA",
-      "FOBAAA",
-      "FFBDHHC",
-      "FDDDOHC",
-      "FEEDHHC",
-      "GGEEECC",
-      "GGG"
+      "HHBBBF",
+      "HOBGGF",
+      "HHBGGFF",
+      "EEEGOFD",
+      "AAEEDDD",
+      "AACCCCD",
+      "AAC"
     ]
   ],
   [
     "AUG13",
     [
-      "CCEHHH",
-      "COEHDH",
-      "CFEEDDD",
-      "CFFEDOG",
-      "BFAAAGG",
-      "BFAAAGG",
-      "BBB"
+      "HHBBBD",
+      "HOBDDD",
+      "HHBGGDF",
+      "EEEGGOF",
+      "AAEEGFF",
+      "AACCCCF",
+      "AAC"
     ]
   ],
   [
     "AUG14",
     [
-      "CCAAAD",
-      "COAAAD",
-      "CHHFDDD",
-      "CHFFFFO",
-      "BHHEEGG",
-      "BEEEGGG",
-      "BBB"
+      "HHHDDD",
+      "HOHEDF",
+      "BBBEDFF",
+      "BGGEEFO",
+      "BGGGEFC",
+      "AAACCCC",
+      "AAA"
     ]
   ],
   [
     "AUG15",
     [
-      "HHAAAD",
-      "HOAAAD",
-      "HHEEDDD",
-      "EEEFFFF",
-      "OGBBBFC",
-      "GGBCCCC",
-      "GGB"
+      "HHHDDD",
+      "HOHCDE",
+      "CCCCDEF",
+      "GGGBEEF",
+      "OGGBEFF",
+      "AAABBBF",
+      "AAA"
     ]
   ],
   [
     "AUG16",
     [
-      "FDDDGE",
-      "FODGGE",
-      "FFDGGEE",
-      "FHHAAAE",
-      "BOHAAAC",
-      "BHHCCCC",
+      "CCHHHD",
+      "COHEHD",
+      "CGGEDDD",
+      "CGGEEAA",
+      "BOGFEAA",
+      "BFFFFAA",
       "BBB"
     ]
   ],
   [
     "AUG17",
     [
-      "BBBAAA",
-      "BOCAAA",
-      "BECCCCF",
-      "EEHHGFF",
-      "EDOHGGF",
-      "EDHHGGF",
-      "DDD"
+      "CCHHHD",
+      "COHEHD",
+      "CGGEDDD",
+      "CGGEEAA",
+      "BGOFEAA",
+      "BFFFFAA",
+      "BBB"
     ]
   ],
   [
     "AUG18",
     [
-      "CCCCDE",
-      "CODDDE",
-      "FFFFDEE",
-      "AAFHHGE",
-      "AABOHGG",
-      "AABHHGG",
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCGHHAA",
+      "BGGOHAA",
+      "BGGHHAA",
       "BBB"
     ]
   ],
   [
     "AUG19",
     [
-      "HHAAAB",
-      "HOAAAB",
-      "HHGBBBD",
-      "CEGGDDD",
-      "CEGGOFD",
-      "CEEFFFF",
-      "CCE"
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCGHHAA",
+      "BGGHOAA",
+      "BGGHHAA",
+      "BBB"
     ]
   ],
   [
     "AUG20",
     [
-      "BBBGGD",
-      "BOGGGD",
-      "BAAADDD",
-      "FAAACHH",
-      "FCCCCOH",
-      "FFEEEHH",
-      "FEE"
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCGAAHH",
+      "BGGAAOH",
+      "BGGAAHH",
+      "BBB"
     ]
   ],
   [
     "AUG21",
     [
-      "CCCCDE",
-      "CODDDE",
-      "FFFFDEE",
-      "HFHBBBE",
-      "HHHBGGO",
-      "AAABGGG",
-      "AAA"
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCGAAHH",
+      "BGGAAHO",
+      "BGGAAHH",
+      "BBB"
     ]
   ],
   [
     "AUG22",
     [
-      "CCEAAA",
-      "COEAAA",
-      "CEEBBBD",
-      "CEFBDDD",
-      "HHFBGGD",
-      "OHFFGGG",
-      "HHF"
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCBBBAA",
+      "HHGGBAA",
+      "OHGGBAA",
+      "HHG"
     ]
   ],
   [
     "AUG23",
     [
-      "CCHHHE",
-      "COHDHE",
-      "CDDDEEF",
-      "CGGDEFF",
-      "BGGAAAF",
-      "BOGAAAF",
-      "BBB"
+      "CFFFFD",
+      "COFEED",
+      "CEEEDDD",
+      "CCBBBAA",
+      "HHGGBAA",
+      "HOGGBAA",
+      "HHG"
     ]
   ],
   [
     "AUG24",
     [
-      "BBBAAA",
-      "BOCAAA",
-      "BECCCCF",
-      "EEGGHHF",
-      "EDGGHFF",
-      "EDOGHHF",
-      "DDD"
+      "CCEHHH",
+      "COEHDH",
+      "CFEEDDD",
+      "CFFEDAA",
+      "BFGGGAA",
+      "BFOGGAA",
+      "BBB"
     ]
   ],
   [
     "AUG25",
     [
-      "EEEGGG",
-      "DOEEGG",
-      "DDDAAAC",
-      "DHHAAAC",
-      "BHFFFFC",
-      "BHHOFCC",
+      "CCFHHH",
+      "COFHDH",
+      "CFFEDDD",
+      "CGFEDAA",
+      "BGGEEAA",
+      "BGGOEAA",
       "BBB"
     ]
   ],
   [
     "AUG26",
     [
-      "BBBAAA",
-      "BOCAAA",
-      "BECFFFF",
-      "EECDFHH",
-      "ECCDDDH",
-      "EGGDOHH",
-      "GGG"
+      "CCEHHH",
+      "COEHDH",
+      "CFEEDDD",
+      "CFFEDAA",
+      "BFGGGAA",
+      "BFGGOAA",
+      "BBB"
     ]
   ],
   [
@@ -2870,13 +2882,13 @@
   [
     "AUG28",
     [
-      "HHDDDE",
-      "HOBDEE",
-      "HHBDEAA",
-      "BBBCEAA",
-      "CCCCFAA",
-      "GGFFFFO",
-      "GGG"
+      "CCEHHH",
+      "COEHDH",
+      "CFEEDDD",
+      "CFFEDGG",
+      "BFAAAGG",
+      "BFAAAGO",
+      "BBB"
     ]
   ],
   [
@@ -2885,10 +2897,10 @@
       "HHAAAD",
       "HOAAAD",
       "HHEEDDD",
-      "EEEFFFF",
-      "GGBBBFC",
-      "GGBCCCC",
-      "OGB"
+      "EEEFBBB",
+      "GGFFFFB",
+      "GGCCCCB",
+      "OGC"
     ]
   ],
   [
@@ -2906,12 +2918,12 @@
   [
     "AUG31",
     [
-      "CCCCED",
-      "COFEED",
-      "HHFEDDD",
-      "HFFEBBB",
-      "HHFAAAB",
-      "GGGAAAB",
+      "HHAAAD",
+      "HOAAAD",
+      "HHEEDDD",
+      "EEEFBBB",
+      "GFFFFCB",
+      "GGCCCCB",
       "GGO"
     ]
   ],
@@ -2930,24 +2942,24 @@
   [
     "SEP2",
     [
-      "GGFFFF",
-      "GGOFAA",
-      "GOHHAAC",
-      "BBBHAAC",
-      "BDHHEEC",
-      "BDEEECC",
-      "DDD"
+      "GGHHAA",
+      "GGOHAA",
+      "GOHHAAD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "SEP3",
     [
-      "ECCCCD",
-      "ECODDD",
-      "EEOFHDH",
-      "GEFFHHH",
-      "GGBFAAA",
-      "GGBFAAA",
+      "FHHHAA",
+      "FHOHAA",
+      "FFODAAC",
+      "FGGDDDC",
+      "BGGDEEC",
+      "BGEEECC",
       "BBB"
     ]
   ],
@@ -2966,13 +2978,13 @@
   [
     "SEP5",
     [
-      "CCCCGG",
-      "CHOHGG",
-      "BHHHOGD",
-      "BEEEDDD",
-      "BBBEEFD",
-      "AAAFFFF",
-      "AAA"
+      "DDDAAA",
+      "FDOAAA",
+      "FDEGOCC",
+      "FFEGGBC",
+      "FEEGGBC",
+      "HEHBBBC",
+      "HHH"
     ]
   ],
   [
@@ -2990,13 +3002,13 @@
   [
     "SEP7",
     [
-      "BBBAAA",
-      "BDOAAA",
-      "BDDDGGO",
-      "FDEEGGG",
-      "FHHEEEC",
-      "FFHCCCC",
-      "FHH"
+      "DDDAAA",
+      "FDOAAA",
+      "FDECCGO",
+      "FFECBGG",
+      "FEECBGG",
+      "HEHCBBB",
+      "HHH"
     ]
   ],
   [
@@ -3014,85 +3026,85 @@
   [
     "SEP9",
     [
-      "GGGAAA",
-      "GGOAAA",
-      "BBBEEED",
-      "BOEEDDD",
-      "BCCCCFD",
-      "HCHFFFF",
-      "HHH"
+      "GGGCCF",
+      "GGOECF",
+      "HHEECFF",
+      "HOEDCFB",
+      "HHEDDDB",
+      "AAADBBB",
+      "AAA"
     ]
   ],
   [
     "SEP10",
     [
-      "BBBHHH",
-      "BEOHDH",
-      "BEDDDGG",
-      "EEOFDGG",
-      "EFFFFGC",
-      "AAACCCC",
-      "AAA"
+      "DDDHHH",
+      "EDOHFH",
+      "EDFFFFC",
+      "EEOCCCC",
+      "BEGGAAA",
+      "BGGGAAA",
+      "BBB"
     ]
   ],
   [
     "SEP11",
     [
-      "DDDAAA",
-      "FDOAAA",
-      "FDEBBBC",
-      "FFEOGBC",
-      "FEEGGBC",
-      "HEHGGCC",
-      "HHH"
+      "DDDHHH",
+      "EDOHFH",
+      "EDCFFFF",
+      "EECOGAA",
+      "BECGGAA",
+      "BCCGGAA",
+      "BBB"
     ]
   ],
   [
     "SEP12",
     [
-      "BBBAAA",
-      "BDOAAA",
-      "BDDDHHC",
-      "FDGGOHC",
-      "FGGGHHC",
-      "FFEEECC",
-      "FEE"
+      "DDDHHH",
+      "EDOHFH",
+      "EDCFFFF",
+      "EECGOAA",
+      "BECGGAA",
+      "BCCGGAA",
+      "BBB"
     ]
   ],
   [
     "SEP13",
     [
-      "DDDAAA",
-      "FDOAAA",
-      "FDECBBB",
-      "FFECBOG",
-      "FEECBGG",
-      "HEHCCGG",
-      "HHH"
+      "DDDHHH",
+      "EDOHFH",
+      "EDCFFFF",
+      "EECAAOG",
+      "BECAAGG",
+      "BCCAAGG",
+      "BBB"
     ]
   ],
   [
     "SEP14",
     [
-      "BBBHHH",
-      "BEOHFH",
-      "BEDFFFF",
-      "EEDGGGO",
-      "EDDDGGC",
-      "AAACCCC",
-      "AAA"
+      "DDDHHH",
+      "EDOHFH",
+      "EDCFFFF",
+      "EECAAGO",
+      "BECAAGG",
+      "BCCAAGG",
+      "BBB"
     ]
   ],
   [
     "SEP15",
     [
-      "CHHAAA",
-      "CHOAAA",
-      "CHHEEED",
-      "CCEEDDD",
-      "OGBBBFD",
-      "GGBFFFF",
-      "GGB"
+      "DDDHHH",
+      "EDOHFH",
+      "EDCFFFF",
+      "EECAAAB",
+      "OECAAAB",
+      "GGCCBBB",
+      "GGG"
     ]
   ],
   [
@@ -3110,12 +3122,12 @@
   [
     "SEP17",
     [
-      "DDDAAA",
-      "EDOAAA",
-      "EDGGHHC",
-      "EEGGGHC",
-      "BEOFHHC",
-      "BFFFFCC",
+      "FFFFGE",
+      "DFOGGE",
+      "DDDGGEE",
+      "DHHAAAE",
+      "BHOAAAC",
+      "BHHCCCC",
       "BBB"
     ]
   ],
@@ -3134,13 +3146,13 @@
   [
     "SEP19",
     [
-      "BBBAAA",
-      "BEOAAA",
-      "BEDDDCC",
-      "EEFDHHC",
-      "EGFDOHC",
-      "GGFFHHC",
-      "GGF"
+      "DDDAAA",
+      "FDOAAA",
+      "FDEGGCC",
+      "FFEGGBC",
+      "FEEGOBC",
+      "HEHBBBC",
+      "HHH"
     ]
   ],
   [
@@ -3158,48 +3170,48 @@
   [
     "SEP21",
     [
-      "CCCCBE",
-      "AAOCBE",
-      "AABBBEE",
-      "AAFGGDE",
-      "HHFGGDO",
-      "HFFGDDD",
-      "HHF"
+      "DDDAAA",
+      "FDOAAA",
+      "FDECCGG",
+      "FFECBGG",
+      "FEECBGO",
+      "HEHCBBB",
+      "HHH"
     ]
   ],
   [
     "SEP22",
     [
-      "GGGBBB",
-      "GGOCCB",
-      "AAACEBF",
-      "AAACEFF",
-      "HHDCEEF",
-      "OHDDDEF",
-      "HHD"
+      "AADDDE",
+      "AAODEE",
+      "AAFDEGG",
+      "FFFFEGG",
+      "HHBBBGC",
+      "OHBCCCC",
+      "HHB"
     ]
   ],
   [
     "SEP23",
     [
-      "BBBAAA",
-      "BEOAAA",
-      "BECCCCF",
-      "EECDGFF",
-      "EDDDGGF",
-      "HOHDGGF",
-      "HHH"
+      "AADDDE",
+      "AAODEE",
+      "AAFDEGG",
+      "FFFFEGG",
+      "HHBBBGC",
+      "HOBCCCC",
+      "HHB"
     ]
   ],
   [
     "SEP24",
     [
-      "FFFFGG",
-      "DFOGGG",
-      "DDDEECC",
-      "DEEEAAC",
-      "BHHHAAC",
-      "BHOHAAC",
+      "AADDDE",
+      "AAODEE",
+      "AAFDECC",
+      "FFFFEGC",
+      "BHHHGGC",
+      "BHOHGGC",
       "BBB"
     ]
   ],
@@ -3218,13 +3230,13 @@
   [
     "SEP26",
     [
-      "AACCGG",
-      "AAOCGG",
-      "AADCEGF",
-      "DDDCEFF",
-      "BHDHEEF",
-      "BHHHOEF",
-      "BBB"
+      "DDDAAA",
+      "FDOAAA",
+      "FDEBBBC",
+      "FFEGGBC",
+      "FEEGGBC",
+      "HEHGOCC",
+      "HHH"
     ]
   ],
   [
@@ -3242,13 +3254,13 @@
   [
     "SEP28",
     [
-      "BBBAAA",
-      "BDOAAA",
-      "BDEEEHH",
-      "DDDCEEH",
-      "CCCCFHH",
-      "GGFFFFO",
-      "GGG"
+      "DDDAAA",
+      "FDOAAA",
+      "FDECBBB",
+      "FFECBGG",
+      "FEECBGG",
+      "HEHCCGO",
+      "HHH"
     ]
   ],
   [
@@ -3266,60 +3278,60 @@
   [
     "SEP30",
     [
-      "GGHHAA",
-      "GGOHAA",
-      "CGHHAAD",
-      "CCCCDDD",
-      "BBBEEED",
-      "BFFFFEE",
-      "BOF"
+      "CHHAAA",
+      "CHOAAA",
+      "CHHEEED",
+      "CCEEDDD",
+      "GGBBBFD",
+      "GGBFFFF",
+      "GOB"
     ]
   ],
   [
     "OCT1",
     [
-      "FFFFBE",
-      "HHFOBE",
-      "OHBBBEE",
-      "HHDAAAE",
-      "DDDAAAC",
-      "GGDCCCC",
-      "GGG"
+      "GGHHHD",
+      "GGHOHD",
+      "OGEEDDD",
+      "EEEFFFF",
+      "AABBBFC",
+      "AABCCCC",
+      "AAB"
     ]
   ],
   [
     "OCT2",
     [
-      "CCFFFF",
-      "CHHOFE",
-      "COHGGEE",
-      "CHHGGDE",
-      "BAAAGDE",
-      "BAAADDD",
-      "BBB"
+      "GGHHHD",
+      "GGHOHD",
+      "GOEEDDD",
+      "EEEFFFF",
+      "AABBBFC",
+      "AABCCCC",
+      "AAB"
     ]
   ],
   [
     "OCT3",
     [
-      "GGHHHD",
-      "GGHOHD",
-      "BGOFDDD",
-      "BFFFFEE",
-      "BBBEEEC",
-      "AAACCCC",
-      "AAA"
+      "AAHHHD",
+      "AAHOHD",
+      "AAOFDDD",
+      "GFFFFEE",
+      "GGBEEEC",
+      "GGBCCCC",
+      "BBB"
     ]
   ],
   [
     "OCT4",
     [
-      "FFFFGG",
-      "HFHOGG",
-      "HHHOGEC",
-      "AADDDEC",
-      "AABDEEC",
-      "AABDECC",
+      "AAHHHD",
+      "AAHOHD",
+      "AAFODDD",
+      "GFFFFEE",
+      "GGBEEEC",
+      "GGBCCCC",
       "BBB"
     ]
   ],
@@ -3338,61 +3350,61 @@
   [
     "OCT6",
     [
-      "AACCCC",
-      "AACOEE",
-      "AAEEEOD",
-      "FBBBDDD",
-      "FHHBGGD",
-      "FFHBGGG",
-      "FHH"
+      "AAHHGG",
+      "AAHOGG",
+      "AAHHGOD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "OCT7",
     [
-      "DCCCCB",
-      "DDDOCB",
-      "DGGBBBO",
-      "GGGEHHH",
-      "AAEEHFH",
-      "AAEFFFF",
-      "AAE"
+      "AAADDD",
+      "AAAODE",
+      "CCCCDEO",
+      "CFFFFEE",
+      "BHFHGGE",
+      "BHHHGGG",
+      "BBB"
     ]
   ],
   [
     "OCT8",
     [
-      "AAABBB",
-      "AAAODB",
-      "HHDDDBF",
-      "OHEEDFF",
-      "HHCEEEF",
-      "GGCCCCF",
-      "GGG"
+      "AAADDD",
+      "AAAODE",
+      "FFFFDEE",
+      "OFCCCCE",
+      "BHCHGGE",
+      "BHHHGGG",
+      "BBB"
     ]
   ],
   [
     "OCT9",
     [
       "AAADDD",
-      "AAAODF",
-      "CHHGDFF",
-      "COHGGFB",
-      "CHHGGFB",
-      "CCEEBBB",
-      "EEE"
+      "AAAODE",
+      "CCCCDEE",
+      "COGHHHE",
+      "BGGHFHE",
+      "BGGFFFF",
+      "BBB"
     ]
   ],
   [
     "OCT10",
     [
-      "CBHHHD",
-      "CBHOHD",
-      "CBBBDDD",
-      "CCOEGGG",
-      "AAEEFGG",
-      "AAEFFFF",
-      "AAE"
+      "AAADDD",
+      "AAAODE",
+      "CCCCDEE",
+      "CGOHHHE",
+      "BGGHFHE",
+      "BGGFFFF",
+      "BBB"
     ]
   ],
   [
@@ -3402,21 +3414,21 @@
       "CAAOFE",
       "CAAHHEE",
       "CAAOHDE",
-      "BBBHHDE",
+      "BGGHHDE",
       "BGGGDDD",
-      "BGG"
+      "BBB"
     ]
   ],
   [
     "OCT12",
     [
-      "DDDBBB",
-      "EDHOHB",
-      "EDHHHBF",
-      "EECCOFF",
-      "GECAAAF",
-      "GGCAAAF",
-      "GGC"
+      "CCFFFF",
+      "CAAOFE",
+      "CAAHHEE",
+      "CAAHODE",
+      "BGGHHDE",
+      "BGGGDDD",
+      "BBB"
     ]
   ],
   [
@@ -3434,95 +3446,95 @@
   [
     "OCT14",
     [
-      "CBHHHD",
-      "CBHOHD",
-      "CBBBDDD",
-      "CCFFFFO",
-      "EEEFAAA",
-      "GGEEAAA",
-      "GGG"
+      "FCCCCD",
+      "FHHOCD",
+      "FFHEDDD",
+      "FHHEEGO",
+      "BAAAEGG",
+      "BAAAEGG",
+      "BBB"
     ]
   ],
   [
     "OCT15",
     [
-      "AAADDD",
-      "AAAODG",
-      "FFFFDGG",
-      "HHFEEGG",
-      "OHBCEEE",
-      "HHBCCCC",
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "HHFAAGE",
+      "OHBAAGG",
+      "HHBAAGG",
       "BBB"
     ]
   ],
   [
     "OCT16",
     [
-      "AAADDD",
-      "AAAODE",
-      "CCCCDEE",
-      "CHHGGGE",
-      "BOHGGFE",
-      "BHHFFFF",
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "HHFAAGE",
+      "HOBAAGG",
+      "HHBAAGG",
       "BBB"
     ]
   ],
   [
     "OCT17",
     [
-      "GGCCCC",
-      "GGCOEE",
-      "FGEEEAA",
-      "FFHHBAA",
-      "FDOHBAA",
-      "FDHHBBB",
-      "DDD"
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "GGFBBBE",
+      "GGOBAAA",
+      "HGHBAAA",
+      "HHH"
     ]
   ],
   [
     "OCT18",
     [
-      "ECCCCF",
-      "EEDOCF",
-      "BEDDDFF",
-      "BEDHHFG",
-      "BBBOHGG",
-      "AAAHHGG",
-      "AAA"
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "AAFHHGE",
+      "AABOHGG",
+      "AABHHGG",
+      "BBB"
     ]
   ],
   [
     "OCT19",
     [
-      "AAABBB",
-      "AAAOCB",
-      "ECCCCBD",
-      "EGGGDDD",
-      "EEGGOFD",
-      "HEHFFFF",
-      "HHH"
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "AAFHHGE",
+      "AABHOGG",
+      "AABHHGG",
+      "BBB"
     ]
   ],
   [
     "OCT20",
     [
-      "FCCCCD",
-      "FFGOCD",
-      "FGGEDDD",
-      "FGGEEHH",
-      "BAAAEOH",
-      "BAAAEHH",
-      "BBB"
+      "DCCCCE",
+      "DDDOCE",
+      "DFFFFEE",
+      "GGFBBBE",
+      "GGGBHOH",
+      "AAABHHH",
+      "AAA"
     ]
   ],
   [
     "OCT21",
     [
-      "FCCHHE",
-      "FFCOHE",
-      "FDCHHEE",
-      "FDCBBBE",
-      "DDDBGGO",
+      "DDDHHE",
+      "CDFOHE",
+      "CDFHHEE",
+      "CFFBBBE",
+      "CCFBGGO",
       "AAABGGG",
       "AAA"
     ]
@@ -3530,13 +3542,13 @@
   [
     "OCT22",
     [
-      "AAADDD",
-      "AAAODF",
-      "CCCCDFF",
-      "GGHCHFB",
-      "GGHHHFB",
-      "OGEEBBB",
-      "EEE"
+      "DDDHHE",
+      "CDFOHE",
+      "CDFHHEE",
+      "CFFBBBE",
+      "CCFBAAA",
+      "OGGBAAA",
+      "GGG"
     ]
   ],
   [
@@ -3554,22 +3566,22 @@
   [
     "OCT24",
     [
-      "FFFFAA",
-      "EEFOAA",
-      "CEEEAAD",
-      "CCCCDDD",
-      "BHHHGGD",
-      "BHOHGGG",
-      "BBB"
+      "AAADDD",
+      "AAAODE",
+      "FFFFDEE",
+      "CCFBBBE",
+      "CHHBGGE",
+      "CHOBGGG",
+      "CHH"
     ]
   ],
   [
     "OCT25",
     [
-      "AAABBB",
+      "AAADDD",
       "AAAODB",
       "EGGGDBC",
-      "EGGDDDC",
+      "EGGBBBC",
       "EEFFFFC",
       "HEHOFCC",
       "HHH"
@@ -3578,37 +3590,37 @@
   [
     "OCT26",
     [
-      "AAAGGG",
-      "AAAOGG",
-      "BBBFFFF",
-      "BECDFHH",
-      "BECDDDH",
-      "EECDOHH",
-      "ECC"
+      "AAADDD",
+      "AAAODB",
+      "EGGGDBC",
+      "EGGBBBC",
+      "EEFFFFC",
+      "HEHFOCC",
+      "HHH"
     ]
   ],
   [
     "OCT27",
     [
-      "FCCCCD",
-      "FHHOCD",
-      "FFHEDDD",
-      "FHHEEGG",
-      "BAAAEGG",
-      "BAAAEOG",
-      "BBB"
+      "AAADDD",
+      "AAAODG",
+      "BBBFDGG",
+      "BECFFGG",
+      "BECFHHH",
+      "EECFHOH",
+      "ECC"
     ]
   ],
   [
     "OCT28",
     [
-      "FFFFAA",
-      "EEFOAA",
-      "CEEEAAD",
-      "CHHHDDD",
-      "CHBHGGD",
-      "CCBGGGO",
-      "BBB"
+      "AAADDD",
+      "AAAODE",
+      "BBBFDEE",
+      "BCCFHHE",
+      "BGCFFHE",
+      "GGCFHHO",
+      "GGC"
     ]
   ],
   [
@@ -3617,10 +3629,10 @@
       "AAHHHD",
       "AAHOHD",
       "AAEEDDD",
-      "EEEFFFF",
-      "GGBBBFC",
-      "GGBCCCC",
-      "OGB"
+      "EEEFBBB",
+      "GGFFFFB",
+      "GGCCCCB",
+      "OGC"
     ]
   ],
   [
@@ -3638,60 +3650,60 @@
   [
     "OCT31",
     [
-      "AACHHF",
-      "AACOHF",
-      "AACHHFF",
-      "DCCGGFB",
-      "DDDGGGB",
-      "DEEEBBB",
-      "EEO"
+      "AAHHHD",
+      "AAHOHD",
+      "AAEEDDD",
+      "EEEFBBB",
+      "GFFFFCB",
+      "GGCCCCB",
+      "GGO"
     ]
   ],
   [
     "NOV1",
     [
-      "BBBCCE",
-      "HHBCOE",
-      "OHBCEEF",
-      "HHDCEFF",
-      "DDDAAAF",
-      "GGDAAAF",
-      "GGG"
+      "GGAAHH",
+      "GGAAOH",
+      "OGAAHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "NOV2",
     [
-      "BBBDHH",
-      "BDDDOH",
-      "BOGDHHC",
-      "FGGAAAC",
-      "FGGAAAC",
-      "FFEEECC",
-      "FEE"
+      "GGAAHH",
+      "GGAAOH",
+      "GOAAHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "NOV3",
     [
-      "FCCCCD",
-      "FCHHOD",
-      "FFOHDDD",
-      "FEHHBBB",
-      "EEGAAAB",
-      "EGGAAAB",
-      "EGG"
+      "AAGGHH",
+      "AAGGOH",
+      "AAOGHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "NOV4",
     [
-      "EECCCC",
-      "DEEEOC",
-      "DDDOGGG",
-      "DFFFFGG",
-      "BHFHAAA",
-      "BHHHAAA",
+      "AAGGHH",
+      "AAGGOH",
+      "AAGOHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
       "BBB"
     ]
   ],
@@ -3699,36 +3711,36 @@
     "NOV5",
     [
       "EECCCC",
-      "GEEEOC",
-      "GGBDOHH",
-      "GGBDDDH",
-      "BBBDFHH",
-      "AAAFFFF",
-      "AAA"
+      "DEEEOC",
+      "DDDFOGG",
+      "DHHFGGG",
+      "BHFFAAA",
+      "BHHFAAA",
+      "BBB"
     ]
   ],
   [
     "NOV6",
     [
-      "CCEHHH",
-      "CEEHOH",
-      "CEDDDOG",
-      "CEFDBGG",
-      "AAFDBGG",
-      "AAFFBBB",
-      "AAF"
+      "EECCCC",
+      "DEEEOC",
+      "DDDFHOH",
+      "DGFFHHH",
+      "BGGFAAA",
+      "BGGFAAA",
+      "BBB"
     ]
   ],
   [
     "NOV7",
     [
-      "EEEBBB",
-      "GGEEOB",
-      "GGDDDBO",
-      "GCCDHHH",
-      "AACDHFH",
-      "AACFFFF",
-      "AAC"
+      "EECCCC",
+      "DEEEOC",
+      "DDDBBBO",
+      "DGGBHHH",
+      "GGGBHFH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
@@ -3746,49 +3758,49 @@
   [
     "NOV9",
     [
-      "AAABBB",
-      "AAAFOB",
-      "CHHFFBD",
-      "COHFDDD",
-      "CHHFGGD",
-      "CCEEGGG",
-      "EEE"
+      "BBBEED",
+      "BEEEOD",
+      "BGGGDDD",
+      "COGGHHH",
+      "CCCCHFH",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "NOV10",
     [
-      "ECCCCD",
-      "ECGGOD",
-      "EEGGDDD",
-      "FEOGBBB",
-      "FHHAAAB",
-      "FFHAAAB",
-      "FHH"
+      "BBBEED",
+      "BEEEOD",
+      "BHHHDDD",
+      "CHOHGGG",
+      "CCCCFGG",
+      "AAAFFFF",
+      "AAA"
     ]
   ],
   [
     "NOV11",
     [
-      "BBBEEE",
-      "BDEEOF",
-      "BDDDFFC",
-      "HDHOGFC",
-      "HHHGGFC",
-      "AAAGGCC",
-      "AAA"
+      "EECCCC",
+      "DEEEOC",
+      "DDDHHGG",
+      "DAAOHGG",
+      "BAAHHFG",
+      "BAAFFFF",
+      "BBB"
     ]
   ],
   [
     "NOV12",
     [
-      "BBBEED",
-      "BEEEOD",
-      "BAAADDD",
-      "FAAAOGG",
-      "FHHCGGG",
-      "FFHCCCC",
-      "FHH"
+      "EECCCC",
+      "DEEEOC",
+      "DDDHHGG",
+      "DAAHOGG",
+      "BAAHHFG",
+      "BAAFFFF",
+      "BBB"
     ]
   ],
   [
@@ -3806,25 +3818,25 @@
   [
     "NOV14",
     [
-      "BBBEED",
-      "BEEEOD",
-      "BAAADDD",
-      "FAAAGGO",
-      "FHHGGGC",
-      "FFHCCCC",
-      "FHH"
+      "EECCCC",
+      "DEEEOC",
+      "DDDGGHH",
+      "DAAGGHO",
+      "BAAGFHH",
+      "BAAFFFF",
+      "BBB"
     ]
   ],
   [
     "NOV15",
     [
-      "EEEBBB",
-      "HHEEOB",
-      "HFFFFBC",
-      "HHFAAAC",
-      "OGDAAAC",
-      "GGDDDCC",
-      "GGD"
+      "EECCCC",
+      "DEEEOC",
+      "DDDFFFF",
+      "DBBBFAA",
+      "OBGGGAA",
+      "HBHGGAA",
+      "HHH"
     ]
   ],
   [
@@ -3832,22 +3844,22 @@
     [
       "EECCCC",
       "DEEEOC",
-      "DDDAAAF",
-      "DHHAAAF",
-      "BOHGGFF",
-      "BHHGGGF",
+      "DDDFFFF",
+      "DHHGFAA",
+      "BOHGGAA",
+      "BHHGGAA",
       "BBB"
     ]
   ],
   [
     "NOV17",
     [
-      "DDDHHH",
-      "EDGHOH",
-      "EDGGAAC",
-      "EEGGAAC",
-      "BEOFAAC",
-      "BFFFFCC",
+      "EECCCC",
+      "DEEEOC",
+      "DDDFFFF",
+      "DHHGFAA",
+      "BHOGGAA",
+      "BHHGGAA",
       "BBB"
     ]
   ],
@@ -3866,72 +3878,72 @@
   [
     "NOV19",
     [
-      "BAAAHH",
-      "BAAAOH",
-      "BBBGHHD",
-      "CEGGDDD",
-      "CEGGOFD",
-      "CEEFFFF",
-      "CCE"
+      "EECCCC",
+      "DEEEOC",
+      "DDDFFFF",
+      "DAAHHFG",
+      "BAAHOGG",
+      "BAAHHGG",
+      "BBB"
     ]
   ],
   [
     "NOV20",
     [
-      "CFFFFD",
-      "CGGFOD",
-      "CGGEDDD",
-      "CCGEEHH",
-      "BAAAEOH",
-      "BAAAEHH",
+      "EECCCC",
+      "DEEEOC",
+      "DDDFFFF",
+      "DAAGFHH",
+      "BAAGGOH",
+      "BAAGGHH",
       "BBB"
     ]
   ],
   [
     "NOV21",
     [
-      "DFFFFE",
-      "DDDFOE",
-      "DCCCCEE",
-      "HCHBBBE",
-      "HHHBGGO",
-      "AAABGGG",
-      "AAA"
+      "EECCCC",
+      "DEEEOC",
+      "DDDFFFF",
+      "DAAGFHH",
+      "BAAGGHO",
+      "BAAGGHH",
+      "BBB"
     ]
   ],
   [
     "NOV22",
     [
-      "AAABBB",
-      "AAAEOB",
-      "GGGEDBF",
-      "GGEEDFF",
-      "HHEDDDF",
-      "OHCCCCF",
-      "HHC"
+      "EEEBBB",
+      "AAEEOB",
+      "AADDDBC",
+      "AAFDGGC",
+      "HHFDGGC",
+      "OHFFGCC",
+      "HHF"
     ]
   ],
   [
     "NOV23",
     [
-      "GFFFFE",
-      "GGDFOE",
-      "GGDDDEE",
-      "CCDBBBE",
-      "CHHBAAA",
-      "COHBAAA",
-      "CHH"
+      "EEEBBB",
+      "AAEEOB",
+      "AADDDBC",
+      "AAFDGGC",
+      "HHFDGGC",
+      "HOFFGCC",
+      "HHF"
     ]
   ],
   [
     "NOV24",
     [
-      "CFFFFD",
-      "CHFHOD",
-      "CHHHDDD",
-      "CCEEBBB",
-      "EEEAAAB",
-      "GGOAAAB",
+      "BBBEEE",
+      "BDEEOF",
+      "BDDDFFC",
+      "HDHAAFC",
+      "HHHAAFC",
+      "GGOAACC",
       "GGG"
     ]
   ],
@@ -3950,188 +3962,188 @@
   [
     "NOV26",
     [
-      "EECCCC",
-      "GEEEOC",
-      "GGBFFFF",
-      "GGBDFHH",
-      "BBBDDDH",
-      "AAADOHH",
+      "BBBEEE",
+      "BDEEOF",
+      "BDDDFFC",
+      "HDHGGFC",
+      "HHHGGFC",
+      "AAAGOCC",
       "AAA"
     ]
   ],
   [
     "NOV27",
     [
-      "EECCCC",
-      "DEEEOC",
-      "DDDAAAF",
-      "DHHAAAF",
-      "BHGGGFF",
-      "BHHGGOF",
-      "BBB"
+      "BBBHHH",
+      "BEEHOH",
+      "BFEEECC",
+      "FFFFGGC",
+      "AADGGGC",
+      "AADDDOC",
+      "AAD"
     ]
   ],
   [
     "NOV28",
     [
-      "DFFFFE",
-      "DDDFOE",
-      "DCCCCEE",
-      "HCHBBBE",
-      "HHHBGGG",
-      "AAABGGO",
-      "AAA"
+      "BBBHHH",
+      "AABHOH",
+      "AABCCCC",
+      "AAFFFFC",
+      "GDDDFEE",
+      "GGDEEEO",
+      "GGD"
     ]
   ],
   [
     "NOV29",
     [
-      "EEEBBB",
-      "HHEEOB",
-      "HFFFFBC",
-      "HHFAAAC",
-      "GGDAAAC",
-      "GGDDDCC",
+      "CAAHHH",
+      "CAAHOH",
+      "CAAFBBB",
+      "CCFFFFB",
+      "GGDEEEB",
+      "GGDDDEE",
       "OGD"
     ]
   ],
   [
     "NOV30",
     [
-      "GGAAHH",
-      "GGAAOH",
-      "CGAAHHD",
-      "CCCCDDD",
-      "BBBEEED",
-      "BFFFFEE",
-      "BOF"
+      "CAAHHH",
+      "CAAHOH",
+      "CAAFBBB",
+      "CCFFFFB",
+      "GGDEEEB",
+      "GGDDDEE",
+      "GOD"
     ]
   ],
   [
     "DEC1",
     [
-      "GGFFFF",
-      "GGEEFO",
-      "OGDEEEC",
-      "DDDCCCC",
-      "BHDHAAA",
-      "BHHHAAA",
+      "GGAAHH",
+      "GGAAHO",
+      "OGAAHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
       "BBB"
     ]
   ],
   [
     "DEC2",
     [
-      "BBBDHH",
-      "BDDDHO",
-      "BOGDHHC",
-      "FGGAAAC",
-      "FGGAAAC",
-      "FFEEECC",
-      "FEE"
+      "GGAAHH",
+      "GGAAHO",
+      "GOAAHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "DEC3",
     [
-      "BBBDDD",
-      "BEHHDO",
-      "BEOHDGG",
-      "EEHHCGG",
-      "ECCCCFG",
-      "AAAFFFF",
-      "AAA"
+      "AAGGHH",
+      "AAGGHO",
+      "AAOGHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "DEC4",
     [
-      "BBBEEE",
-      "BGEEDO",
-      "BGGODHH",
-      "CGGDDDH",
-      "CCCCFHH",
-      "AAAFFFF",
-      "AAA"
+      "AAGGHH",
+      "AAGGHO",
+      "AAGOHHD",
+      "FFFFDDD",
+      "BCFEEED",
+      "BCCCCEE",
+      "BBB"
     ]
   ],
   [
     "DEC5",
     [
-      "EEFFFF",
-      "DEEEFO",
-      "DDDHOHB",
-      "DGGHHHB",
-      "GGGCBBB",
-      "AAACCCC",
-      "AAA"
+      "HHFFFF",
+      "HGGGFO",
+      "HHGGOEC",
+      "AADDDEC",
+      "AABDEEC",
+      "AABDECC",
+      "BBB"
     ]
   ],
   [
     "DEC6",
     [
-      "AAABCC",
-      "AAABCO",
-      "FBBBCOG",
-      "FFHHCGG",
-      "FDHEEGG",
-      "FDHHEEE",
-      "DDD"
+      "HHFDDD",
+      "HFFEDO",
+      "HHFEDOG",
+      "AAFEEGG",
+      "AABCEGG",
+      "AABCCCC",
+      "BBB"
     ]
   ],
   [
     "DEC7",
     [
-      "BBBDDD",
-      "BAAEDO",
-      "BAAEDGO",
-      "FAAEEGG",
-      "FHHCEGG",
-      "FFHCCCC",
-      "FHH"
+      "HHFDDD",
+      "HFFEDO",
+      "HHFEDGO",
+      "AAFEEGG",
+      "AABCEGG",
+      "AABCCCC",
+      "BBB"
     ]
   ],
   [
     "DEC8",
     [
-      "AAABBB",
-      "AAABDO",
-      "HHFBDDD",
-      "OHFFDEE",
-      "HHFEEEC",
-      "GGFCCCC",
-      "GGG"
+      "HHFDDD",
+      "HFFEDO",
+      "HHFEDAA",
+      "OGFEEAA",
+      "GGBCEAA",
+      "GGBCCCC",
+      "BBB"
     ]
   ],
   [
     "DEC9",
     [
-      "GGGBBB",
-      "DGGBEO",
-      "DDDBEEC",
-      "DOFHHEC",
-      "FFFFHEC",
-      "AAAHHCC",
-      "AAA"
+      "HHFDDD",
+      "HFFEDO",
+      "HHFEDAA",
+      "GOFEEAA",
+      "GGBCEAA",
+      "GGBCCCC",
+      "BBB"
     ]
   ],
   [
     "DEC10",
     [
-      "BBBDDD",
-      "BEGGDO",
-      "BEGGDCC",
-      "EEOGHHC",
-      "EFFFFHC",
-      "AAAFHHC",
-      "AAA"
+      "FHHDDD",
+      "FFHEDO",
+      "FHHEDAA",
+      "FGOEEAA",
+      "GGBCEAA",
+      "GGBCCCC",
+      "BBB"
     ]
   ],
   [
     "DEC11",
     [
-      "EEFFFF",
-      "DEEEFO",
+      "FFFFEE",
+      "DFEEEO",
       "DDDHHCC",
       "DGGOHBC",
       "GGGHHBC",
@@ -4142,121 +4154,121 @@
   [
     "DEC12",
     [
-      "AAFDDD",
-      "AAFFDO",
-      "AAFBDCC",
-      "HHFBOGC",
-      "HBBBGGC",
-      "HHEEGGC",
-      "EEE"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDHHCC",
+      "DGGHOBC",
+      "GGGHHBC",
+      "AAABBBC",
+      "AAA"
     ]
   ],
   [
     "DEC13",
     [
-      "AAADDD",
-      "AAACDO",
-      "CCCCDHH",
-      "BBBEEOH",
-      "BEEEFHH",
-      "BGGFFFF",
-      "GGG"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCHH",
+      "DGGCBOH",
+      "GGGCBHH",
+      "AAACBBB",
+      "AAA"
     ]
   ],
   [
     "DEC14",
     [
-      "GGFDDD",
-      "GGFEDO",
-      "GFFEDHH",
-      "AAFEEHO",
-      "AABCEHH",
-      "AABCCCC",
-      "BBB"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCHH",
+      "DGGCBHO",
+      "GGGCBHH",
+      "AAACBBB",
+      "AAA"
     ]
   ],
   [
     "DEC15",
     [
-      "AAADDD",
-      "AAAFDO",
-      "BBBFDCC",
-      "HHBFFGC",
-      "OHBFGGC",
-      "HHEEGGC",
-      "EEE"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCAA",
+      "DGGCBAA",
+      "OGGCBAA",
+      "HGHCBBB",
+      "HHH"
     ]
   ],
   [
     "DEC16",
     [
-      "EEFFFF",
-      "DEEEFO",
-      "DDDAAAC",
-      "DHHAAAC",
-      "BOHGGGC",
-      "BHHGGCC",
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCAAA",
+      "DHHCAAA",
+      "BOHCGGG",
+      "BHHCCGG",
       "BBB"
     ]
   ],
   [
     "DEC17",
     [
-      "GGGEEE",
-      "GGEECO",
-      "FCCCCAA",
-      "FFHHBAA",
-      "FDOHBAA",
-      "FDHHBBB",
-      "DDD"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCAAA",
+      "DHHCAAA",
+      "BHOCGGG",
+      "BHHCCGG",
+      "BBB"
     ]
   ],
   [
     "DEC18",
     [
-      "AAABBB",
-      "AAABDO",
-      "EEEBDDD",
-      "CCEEDGG",
-      "CHHOFGG",
-      "CHFFFFG",
-      "CHH"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCCC",
+      "DAAHHGC",
+      "BAAOHGG",
+      "BAAHHGG",
+      "BBB"
     ]
   ],
   [
     "DEC19",
     [
-      "BAAAHH",
-      "BAAAHO",
-      "BBBGHHD",
-      "CEGGDDD",
-      "CEGGOFD",
-      "CEEFFFF",
-      "CCE"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCCC",
+      "DAAHHGC",
+      "BAAHOGG",
+      "BAAHHGG",
+      "BBB"
     ]
   ],
   [
     "DEC20",
     [
-      "AAABCC",
-      "AAABCO",
-      "FBBBCGG",
-      "FFHHCGG",
-      "FDHEEOG",
-      "FDHHEEE",
-      "DDD"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCCC",
+      "DAACGHH",
+      "BAAGGOH",
+      "BAAGGHH",
+      "BBB"
     ]
   ],
   [
     "DEC21",
     [
-      "BBBDDD",
-      "AABEDO",
-      "AABEDGG",
-      "AAFEEGG",
-      "HHFCEGO",
-      "HFFCCCC",
-      "HHF"
+      "FFFFEE",
+      "DFEEEO",
+      "DDDCCCC",
+      "DAACGHH",
+      "BAAGGHO",
+      "BAAGGHH",
+      "BBB"
     ]
   ],
   [
@@ -4274,97 +4286,109 @@
   [
     "DEC23",
     [
-      "GGGBBB",
-      "GGDBEO",
-      "DDDBEAA",
-      "CCDEEAA",
-      "CHHEFAA",
-      "COHFFFF",
-      "CHH"
+      "AAADDD",
+      "AAAEDO",
+      "GGGEDCC",
+      "GGFEEBC",
+      "HHFFEBC",
+      "HOFBBBC",
+      "HHF"
     ]
   ],
   [
     "DEC24",
     [
-      "BBBDDD",
-      "BEAADO",
-      "BEAADCC",
-      "EEAAHHC",
-      "EFFFFHC",
-      "GGOFHHC",
+      "AAADDD",
+      "AAAEDO",
+      "HHHEDCC",
+      "HFHEEBC",
+      "FFFFEBC",
+      "GGOBBBC",
       "GGG"
     ]
   ],
   [
     "DEC25",
     [
-      "AAABBB",
-      "AAABDO",
-      "EEEBDDD",
-      "CCEEDHH",
-      "CGFFFFH",
-      "CGGOFHH",
-      "CGG"
+      "EEEDDD",
+      "HHEEDO",
+      "HBBBDCC",
+      "HHFBAAC",
+      "GFFBAAC",
+      "GGFOAAC",
+      "GGF"
     ]
   ],
   [
     "DEC26",
     [
-      "AAFDDD",
-      "AAFFDO",
-      "AAFBDCC",
+      "EEEDDD",
+      "HHEEDO",
+      "HBBBDCC",
       "HHFBGGC",
-      "HBBBGGC",
-      "HHEEOGC",
-      "EEE"
+      "AAFBGGC",
+      "AAFFOGC",
+      "AAF"
     ]
   ],
   [
     "DEC27",
     [
-      "CCCCEE",
-      "CFEEEO",
-      "FFFFGGG",
-      "AADDDGG",
-      "AABDHHH",
-      "AABDHOH",
-      "BBB"
+      "EEEDDD",
+      "HHEEDO",
+      "HBBBDCC",
+      "HHFBGGC",
+      "AAFBGGC",
+      "AAFFGOC",
+      "AAF"
     ]
   ],
   [
     "DEC28",
     [
-      "HHFFFF",
-      "HDDDFO",
-      "HHDCCCC",
-      "AADGGGC",
-      "AABGGEE",
-      "AABEEEO",
-      "BBB"
+      "EEEDDD",
+      "CCEEDO",
+      "CBBBDAA",
+      "CBHHHAA",
+      "CBHFHAA",
+      "GGFFFFO",
+      "GGG"
     ]
   ],
   [
     "DEC29",
     [
-      "CAABBB",
-      "CAABDO",
-      "CAABDHH",
-      "CCFDDDH",
-      "GGFEEHH",
-      "GGFFEEE",
-      "OGF"
+      "EEEDDD",
+      "CCEEDO",
+      "CHHFDAA",
+      "CHFFBAA",
+      "CHHFBAA",
+      "GGGFBBB",
+      "OGG"
     ]
   ],
   [
     "DEC30",
     [
-      "BBBDHH",
-      "BDDDHO",
-      "BEEDHHF",
-      "CCEEEFF",
-      "CGGAAAF",
-      "CGGAAAF",
-      "COG"
+      "EEEDDD",
+      "CGEEDO",
+      "CGGFDAA",
+      "CGGFBAA",
+      "CCFFBAA",
+      "HHHFBBB",
+      "HOH"
+    ]
+  ],
+  [
+    "DEC31",
+    [
+      "EEEDDD",
+      "GGEEDO",
+      "GGGFDAA",
+      "CHHFBAA",
+      "CHFFBAA",
+      "CHHFBBB",
+      "CCO"
     ]
   ]
 ]
