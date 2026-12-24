@@ -4,7 +4,8 @@
   "description": "Pick a date and see how to lay the eight pieces of a daily puzzle calendar so only that month and day show, with every solution.",
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "stamp": "node tools/stamp.cjs"
   },
   "dependencies": {
     "chalk": "^5.4.1"

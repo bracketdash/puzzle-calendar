@@ -26,4 +26,4 @@ The scripts that made the solutions still run from this folder, after `npm insta
 
 [Playset](https://bracketdash.github.io/playset/) draws the page: its stylesheet, the help window and the light / dark / system switch, loaded from jsDelivr. The page itself is `index.html` with `ui/app.js` (the page's code), `ui/solutions.js` (every solution) and `ui/styles.css`; the rest of the folder is the command line tools above. Open `index.html` straight from disk, or see it live.
 
-Tests: `npm install`, then `npm test`. `tests/solutions.test.cjs` checks that every stored solution lays the eight pieces so only that day's month and date show, where each tap leads, and the best path.
+Tests: `npm install`, then `npm test`. `tests/solutions.test.cjs` checks that every stored solution lays the eight pieces so only that day's month and date show, where each tap leads, and the best path. `tests/page.test.cjs` checks that `index.html` asks for the newest copy of each file. Run `npm run stamp` after changing one, so nobody's browser mixes the new page with an old file it had saved.
